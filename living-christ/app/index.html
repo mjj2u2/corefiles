@@ -285,7 +285,7 @@ footer a{color:var(--gold-hi)}
   <symbol id="star" viewBox="0 0 20 20"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z" fill="currentColor"/></symbol>
 </svg>
 
-<div id="review" class="review wrap" hidden><div class="inner"><span><b>Mockup for your review.</b> Dec 1, 24 and 31 now use simpler, warmer wording, with an “In plain words” line under each quote. Is this the right voice?</span><a href="#outline">31-day outline ›</a></div></div>
+<div id="review" class="review wrap" hidden><div class="inner"><span><b>New wording to review:</b> open <a href="#day-01">Dec 1</a>, <a href="#day-24">Dec 24</a> or <a href="#day-31">Dec 31</a> to read the simpler, warmer voice, with an “In plain words” line under each quote.</span><a href="#outline">31-day outline ›</a></div></div>
 <header class="topbar wrap"><div class="inner">
   <a class="brand" href="#home" aria-label="Author and Finisher home"><svg aria-hidden="true"><use href="#seal"/></svg><span class="brand-word"><small>Thirty-one days with</small>Author &amp; Finisher</span></a>
   <nav class="topnav" aria-label="Main">
@@ -390,7 +390,7 @@ footer a{color:var(--gold-hi)}
           <p class="eyebrow">December 1 – 31 · Jesus Christ</p>
           <h1><span class="big foil">Author</span><span class="and">and</span><span class="big foil">Finisher</span></h1>
           ${flourish()}
-          <p class="hero-lede">${esc(m.tagline)} “${esc(m.thesis.text)}”</p>
+          <p class="hero-lede">Jesus has been working for you since before the world was made, and He’s still working for you now. Every day in December, you’ll see one more piece of His story, and where you fit in it.</p>
           <div class="hero-cta"><a class="btn btn-gold" href="#day-${pad(todayDay)}">${openDay ? "Open Today’s Page" : "Begin with December 1"}</a><a class="btn btn-ghost" href="#panorama">See the Panorama</a></div>
           ${countdown()}
           <p class="hero-note">Church sources only · Every quote verified · Jesus the Christ as our roadmap</p>
@@ -403,10 +403,10 @@ footer a{color:var(--gold-hi)}
       <p class="kicker">Each Day</p><h2 class="section-title">How the Picture Is Painted</h2>${flourish()}
       <p class="lede">“${esc(m.likeness.text)}” (${ext(m.likeness.url, m.likeness.cite)}). Every day from December 1 to 23 sets a scene from one age beside the moment in Jesus’s life that it pointed to.</p>
       <div class="steps">
-        <article class="step"><span class="numeral foil">I</span><h3>Then</h3><p>A scene from before the world, the patriarchs, Moses, the prophets or the Book of Mormon.</p></article>
-        <article class="step"><span class="numeral foil">II</span><h3>In His Life</h3><p>The moment in His mortal life that fulfilled it, following <i>Jesus the Christ</i> chapter by chapter.</p></article>
-        <article class="step"><span class="numeral foil">III</span><h3>Key Words</h3><p>Exact quotes from scripture, prophets and apostles, each linked to its source.</p></article>
-        <article class="step"><span class="numeral foil">IV</span><h3>For You</h3><p>One line for your life today and one question to ponder.</p></article>
+        <article class="step"><span class="numeral foil">I</span><h3>Then</h3><p>A moment from long ago: before the world, Adam, Noah, Moses, the prophets.</p></article>
+        <article class="step"><span class="numeral foil">II</span><h3>In His Life</h3><p>The moment in Jesus’s life that it was pointing to all along.</p></article>
+        <article class="step"><span class="numeral foil">III</span><h3>Key Words</h3><p>The exact words from scripture and prophets, plus what they mean in plain words.</p></article>
+        <article class="step"><span class="numeral foil">IV</span><h3>For You</h3><p>What it means for your life today, and one question to think about.</p></article>
       </div>
     </div></section>
     <section class="band velvet wrap" id="panorama"><div class="inner">
@@ -563,7 +563,7 @@ footer a{color:var(--gold-hi)}
     if (!m) jump.value = "";
     app.firstElementChild?.classList.add("view-enter");
   }
-  fetch("days.json").then(r => r.json()).then(data => {
+  fetch("days.json?v=4", {cache: "no-cache"}).then(r => r.json()).then(data => {
     DATA = data;
     jump.innerHTML = `<option value="">Go to a day…</option>` + DATA.days.map(d => `<option value="${d.day}">${esc(d.date)} · ${esc(d.title)}</option>`).join("");
     jump.addEventListener("change", () => { if (jump.value) location.hash = "day-" + pad(jump.value); });
