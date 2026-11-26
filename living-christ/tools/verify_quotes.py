@@ -59,7 +59,7 @@ PHRASES = [
 ]
 
 def main():
-    data = json.load(open(os.path.join(ROOT, "app/days.json")))
+    data = json.load(open(sys.argv[sys.argv.index("--file")+1] if "--file" in sys.argv else os.path.join(ROOT, "app/days.json")))
     results = []
     for d in data["days"]:
         for q in d.get("quotes", []):

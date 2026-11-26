@@ -15,10 +15,10 @@
 - `tools/media_catalog.py <collection-slug>…`: lists Gospel Media Library images through the site's `/media/api/getcollection` endpoint.
 - `research/media-catalog-full.tsv`: about 1,078 Church images (Jesus Christ, Christmas, Gospel Art, Easter collections).
 
-## Current state (end of session 2, 2026-11-26)
-- **Mockup v2 published:** https://claude.ai/artifact/RyrwJYcd4rDED1khP4fSKJ, using the shadow + fulfillment structure and North Pole Post styling. It is waiting on the user's review.
-- Content: `app/days.json` is the source of truth. `research/make_days_v2.py` generated it; don't rerun the generator unless you intend to overwrite hand edits.
-- Images: `python3 tools/fetch_images.py` downloads all 54 (shadow = dayNN.jpg, fulfillment = dayNN-f.jpg) into app/img (gitignored).
-- Verify before every publish: `python3 tools/verify_quotes.py --log` and `python3 tools/verify_refs.py --log`. Both must pass.
-- Style reference: `mjj2u2/apps` → `north-pole-post/` (read-only). Keep it reverent, with no script fonts.
-- To republish: read the artifact, then publish `living-christ/app/index.html` with url=…, root=living-christ/app, files = days.json plus every img/*.jpg (109 files).
+## Current state (end of session 3, 2026-11-26)
+- **The app lives in `mjj2u2/apps` → `living-christ/`** (branch `living-christ`; merge it to main and deploy with `./living-christ/deploy.sh` on the server). Follow `apps/CLAUDE.md` (test through https://p.mj42.net only; full_test.py must pass).
+- **Source of truth for content:** `apps/living-christ/static/days.json`. This repo keeps the research: tools, catalogs and logs. After editing, verify with
+  `python3 tools/verify_quotes.py --file /path/to/apps/living-christ/static/days.json` and `python3 tools/verify_refs.py --file …`.
+- Structure: strict timeline; each day = act, emotion (word and family), "shows", refs, JtC; full days add quotes (with `plain`), forYou, ponder. Images: `static/img/dayNN.jpg` (+ `-sm`), never cropped.
+- The design is new (white, Newsreader + Inter, calendar, His Heart spectrum, timeline, Roadmap). The user has NOT reviewed it yet.
+- The old claude.ai artifact (https://claude.ai/artifact/RyrwJYcd4rDED1khP4fSKJ) is obsolete. The user said they don't want an artifact; offer to delete it.

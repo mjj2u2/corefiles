@@ -1,6 +1,22 @@
 # Task Log
 Newest first.
 
+## 2026-11-26 — Session 3 (redesign + move into the portal)
+**User feedback:** didn't like the look and feel. Wants it redesigned from scratch with more white; no "Then / In His Life"; no cropped heads in paintings. Focus on what He did, how it shows His love and what kind of person He is, and His full range of emotions, so we see Him as a real person and revere Him. Chose a **strict timeline** (Dec 1–23 before His birth, as Jehovah; Dec 24 birth; Dec 25–31 life → return). Then: **"I don't want an artifact. I want this in apps and published in the portal."**
+
+**Done**
+- New content plan (`research/make_days_v3.py` → `app/days.json`): each day is one act, an emotion (word plus family: love, joy, sorrow, compassion, patience, strength, humility), "what it shows about Him", refs and JtC chapters. All 42 chapters mapped. Pre-birth acts use only passages where the speaker is Jehovah (JtC ch. 4 p2). Moses 7's weeping God (the Father) and Enos (ambiguous speaker) were avoided. Jacob 5's Lord of the vineyard is Jesus Christ per the BoM Seminary Student Manual 2024.
+- Full sample days: Dec 1 (Here Am I), Dec 24 (birth), Dec 26 (Jesus Wept), Dec 31 (It Is Done). verify_quotes: 47/47. verify_refs: 139 refs, 68 phrases, 0 problems.
+- 31 images (CODE_0/CODE_0MR), shown whole everywhere (object-fit: contain).
+- **App built in `mjj2u2/apps` → `living-christ/`** (branch `living-christ`, pushed): FastAPI + portal SSO, user unit on 8044, nginx route `/living-christ/`, public tile "Author & Finisher" (new `star` icon), full_test.py, deploy.sh, README. CLAUDE.md and NETWORK_ARCHITECTURE.md registries updated (next free port 8045).
+- The claude.ai artifact is no longer the target (the user does not want an artifact).
+
+**Not done (needs the user's server; no computer is attached to the session)**
+- Merge the branch, then on the server run `cd /home/mike/apps && git checkout main && git merge living-christ && ./living-christ/deploy.sh`. This needs `sudo apps-nginx-deploy`. full_test.py must pass, per apps CLAUDE.md.
+
+**Next**
+- The user reviews the new design live in the portal. Then write the other 27 days in full in the same voice.
+
 ## 2026-11-26 — Session 2b (voice)
 - The user asked for it to be "relatable" and chose **simpler, warmer wording**, with the 3 samples redone first.
 - Rewrote Dec 1, 24 and 31 (summary, Then, In His life, How They Connect, story, For you, Ponder) in a teen voice and added `plain` glosses to all 9 key quotes. verify_refs: days 1/24/31 have 0 problems. verify_quotes: 44/44.

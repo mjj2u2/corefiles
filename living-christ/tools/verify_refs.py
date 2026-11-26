@@ -32,7 +32,7 @@ def walk(o, refs, texts):
     if isinstance(o, dict):
         if "url" in o and "ref" in o: refs.append(o)
         for k, v in o.items():
-            if k in ("text", "summary", "forYou", "ponder", "note") and isinstance(v, str): texts.append(v)
+            if k in ("text", "summary", "forYou", "ponder", "note", "act", "shows") and isinstance(v, str): texts.append(v)
             elif k != "verify": walk(v, refs, texts)
     elif isinstance(o, list):
         for v in o: walk(v, refs, texts)
@@ -47,7 +47,7 @@ def url_to_fetch(url):
     return u.path, ids
 
 def main():
-    data = json.load(open(os.path.join(ROOT, "app/days.json")))
+    data = json.load(open(sys.argv[sys.argv.index("--file")+1] if "--file" in sys.argv else os.path.join(ROOT, "app/days.json")))
     only = int(sys.argv[sys.argv.index("--day") + 1]) if "--day" in sys.argv else None
     problems, checked_refs, checked_q = [], 0, 0
     for d in data["days"]:
