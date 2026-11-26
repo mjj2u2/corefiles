@@ -1,0 +1,393 @@
+<meta charset="utf-8">
+<title>Author and Finisher</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: a night-sky mural of 31 panels joined by one thread of light, above reading pages set like quiet folios. */
+:root{
+  --bg:#F5F3EE; --surface:#FFFFFF; --ink:#1C2132; --muted:#5B6173; --line:#DDD7CA;
+  --gold:#94681F; --gold-soft:#E9DCBF; --night:#0F1630; --night-2:#18224A; --night-ink:#EDE6D4; --night-muted:#A9B0C8; --thread:#E6C474;
+  --display:"Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --label:"Cinzel", "Trajan Pro", Georgia, serif;
+  --body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --measure:40rem; --radius:10px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0C1122; --surface:#141B33; --ink:#ECE6D8; --muted:#A4AABD; --line:#2A3354;
+  --gold:#E2C17A; --gold-soft:#2A2414; --night:#080C1C; --night-2:#121A38; --night-ink:#EDE6D4; --night-muted:#A9B0C8; --thread:#E6C474; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0C1122; --surface:#141B33; --ink:#ECE6D8; --muted:#A4AABD; --line:#2A3354;
+  --gold:#E2C17A; --gold-soft:#2A2414; --night:#080C1C; --night-2:#121A38; --night-ink:#EDE6D4; --night-muted:#A9B0C8; --thread:#E6C474; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--thread);outline-offset:3px;border-radius:4px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.inner{max-width:72rem;margin:0 auto}
+.label{font:600 .72rem/1.2 var(--label);letter-spacing:.14em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;line-height:1.1;margin:0}
+
+/* Review banner */
+.review{background:var(--gold-soft);color:var(--ink);font-size:.92rem;padding-block:.55rem}
+.review .inner{display:flex;gap:.5rem 1rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.review b{font-weight:600}
+
+/* Top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:.6rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.bar .inner{display:flex;align-items:center;gap:.75rem;justify-content:space-between;flex-wrap:wrap}
+.brand{font:600 1.35rem/1 var(--display);color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{font:600 .62rem/1 var(--label);letter-spacing:.16em;color:var(--gold);display:block;margin-bottom:.2rem}
+.nav{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+.nav a,.btn{font:600 .9rem/1 var(--body);color:var(--ink);text-decoration:none;padding:.55rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);cursor:pointer}
+.nav a[aria-current="page"]{border-color:var(--gold);color:var(--gold)}
+select{font:600 .9rem var(--body);padding:.5rem .6rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:12rem}
+
+/* Hero (home) */
+.sky{background:radial-gradient(120% 90% at 50% 0%,var(--night-2) 0%,var(--night) 60%);color:var(--night-ink)}
+.hero{padding-block:3.2rem 2rem;text-align:left}
+.hero .label{color:var(--thread)}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:600;letter-spacing:.01em;margin:.6rem 0 .8rem}
+.hero p.lede{max-width:36rem;color:var(--night-muted);font-size:1.12rem;margin:0}
+.thesis{margin:1.8rem 0 0;max-width:42rem;font:500 italic clamp(1.3rem,2.6vw,1.65rem)/1.35 var(--display);color:var(--night-ink);border-left:1px solid var(--thread);padding-left:1rem}
+.thesis cite{display:block;margin-top:.5rem;font:400 normal .85rem/1.4 var(--body);color:var(--night-muted)}
+.thesis cite a{color:var(--thread)}
+
+/* Panorama */
+.pano-wrap{padding-block:1.5rem 2.4rem}
+.pano-head{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:end;justify-content:space-between;margin-bottom:1rem}
+.pano-head h2{font-size:1.6rem;color:var(--night-ink)}
+.pano-head p{margin:.2rem 0 0;color:var(--night-muted);font-size:.95rem;max-width:34rem}
+.toggle{display:inline-flex;border:1px solid #3A4570;border-radius:999px;padding:3px;gap:3px}
+.toggle button{font:600 .85rem/1 var(--body);border:0;border-radius:999px;padding:.55rem .85rem;background:transparent;color:var(--night-muted);cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--thread);color:#1A1406}
+.pano-tools{display:flex;gap:.5rem;align-items:center}
+.arrow{width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid #3A4570;background:transparent;color:var(--night-ink);font-size:1.1rem;cursor:pointer}
+.pano{overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding-bottom:.6rem;scrollbar-color:#3A4570 transparent}
+.track{display:flex;gap:0;width:max-content;position:relative}
+.era{display:flex;flex-direction:column;padding-inline:.35rem;position:relative}
+.era-name{font:600 .66rem/1.2 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--era);padding:0 .35rem .55rem;white-space:nowrap;border-bottom:1px solid color-mix(in srgb,var(--era) 45%,transparent);margin-bottom:.8rem}
+.era-name span{display:block;font:400 .78rem/1.3 var(--body);letter-spacing:0;text-transform:none;color:var(--night-muted);margin-top:.2rem}
+.panels{display:flex;gap:.6rem}
+.panel{width:9.5rem;flex:none;text-decoration:none;color:var(--night-ink);scroll-snap-align:start;display:flex;flex-direction:column;gap:.5rem;position:relative}
+.panel .frame{aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:#0A0F22;outline:1px solid rgba(230,196,116,.18);position:relative}
+.panel img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease,filter .5s ease}
+.panel:hover img{transform:scale(1.04)}
+.panel .num{font:600 .72rem/1 var(--label);letter-spacing:.12em;color:var(--thread)}
+.panel .t{font:600 1.08rem/1.15 var(--display)}
+.panel .pill{position:absolute;top:.45rem;left:.45rem;font:600 .62rem/1 var(--body);letter-spacing:.04em;padding:.3rem .45rem;border-radius:999px;background:rgba(10,15,34,.78);color:var(--thread)}
+.panel.birth .frame{outline:2px solid var(--thread);box-shadow:0 0 28px rgba(230,196,116,.35)}
+.panel.veiled img{filter:grayscale(1) brightness(.25) blur(2px)}
+.panel.veiled .t{color:var(--night-muted)}
+.dot{height:14px;position:relative}
+.dot::before{content:"";position:absolute;left:-.6rem;right:0;top:6px;height:2px;background:linear-gradient(90deg,rgba(230,196,116,.15),var(--thread),rgba(230,196,116,.15))}
+.dot::after{content:"";position:absolute;left:calc(50% - 5px);top:2px;width:10px;height:10px;border-radius:50%;background:var(--thread);box-shadow:0 0 10px var(--thread)}
+.panel.veiled .dot::after{background:#3A4570;box-shadow:none}
+.here{width:5.5rem;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:.5rem;padding-bottom:2.9rem;text-align:center}
+.here .pin{font:600 .62rem/1.25 var(--label);letter-spacing:.12em;color:#1A1406;background:var(--thread);padding:.45rem .5rem;border-radius:6px}
+.here .stem{width:2px;flex:1;max-height:9rem;background:linear-gradient(var(--thread),transparent)}
+.frameline{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem 2rem;margin-top:1.6rem;color:var(--night-muted);font-size:.95rem}
+.frameline q{font:500 italic 1.15rem/1.4 var(--display);color:var(--night-ink);quotes:"“" "”"}
+.frameline a{color:var(--thread)}
+
+/* Day page */
+.dayhead{padding-block:1.6rem 0}
+.crumbs{display:flex;flex-wrap:wrap;gap:.3rem .9rem;color:var(--gold)}
+.crumbs .label:not(:first-child)::before{content:"·";margin-right:.9rem;color:var(--muted)}
+.dayhead h1{font-size:clamp(2.2rem,5.6vw,3.6rem);margin:.6rem 0 0;max-width:22ch}
+.art{margin:1.6rem 0 0;background:var(--night);border-radius:var(--radius);padding:clamp(.6rem,2vw,1.2rem);display:flex;flex-direction:column;align-items:center}
+.art img{max-height:min(68vh,44rem);width:auto;max-width:100%;border-radius:4px;display:block}
+.art figcaption{color:var(--night-muted);font-size:.82rem;padding:.6rem .2rem 0;text-align:center}
+.art figcaption a{color:var(--thread)}
+.read{display:grid;grid-template-columns:minmax(0,var(--measure)) minmax(0,18rem);gap:2.5rem;justify-content:center;padding-block:2.2rem 1rem}
+@media (max-width:860px){.read{grid-template-columns:minmax(0,1fr)}}
+.sec+.sec{margin-top:2.2rem}
+.sec>.label{color:var(--gold);display:block;margin-bottom:.6rem}
+.summary{font:500 1.42rem/1.45 var(--display);margin:0}
+.story{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem}
+.story h3{font-size:1.5rem;margin-bottom:.5rem}
+.story p{margin:0}
+.story .src{margin-top:.8rem;font-size:.88rem;color:var(--muted)}
+blockquote{margin:0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--gold)}
+blockquote+blockquote{margin-top:1.4rem}
+blockquote p{margin:0;font:500 1.32rem/1.42 var(--display)}
+blockquote cite{display:block;margin-top:.45rem;font:400 normal .88rem/1.4 var(--body);color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips a{font-size:.92rem;text-decoration:none;padding:.4rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.chips a:hover{border-color:var(--gold)}
+.side{display:flex;flex-direction:column;gap:1rem;align-self:start;position:sticky;top:5.5rem}
+@media (max-width:860px){.side{position:static}}
+.note{border-radius:var(--radius);padding:1.1rem 1.2rem;background:var(--surface);border:1px solid var(--line)}
+.note .label{color:var(--gold);display:block;margin-bottom:.45rem}
+.note p{margin:0}
+.note.ponder{background:var(--night);border-color:var(--night);color:var(--night-ink)}
+.note.ponder p{font:500 italic 1.2rem/1.4 var(--display)}
+.note.ponder .label{color:var(--thread)}
+.note small{display:block;margin-top:.5rem;color:var(--muted);font-size:.8rem}
+.draft{display:inline-block;font:600 .72rem/1 var(--body);letter-spacing:.04em;padding:.35rem .6rem;border-radius:999px;border:1px dashed var(--gold);color:var(--gold);margin-top:.9rem}
+.outline-list{margin:0;padding-left:1.1rem}
+.outline-list li+li{margin-top:.35rem}
+
+/* Mini strip on day pages */
+.strip{background:var(--night);color:var(--night-ink);border-radius:var(--radius);padding:1rem 1.1rem 1.1rem;margin-block:1.5rem 0}
+.strip-top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--night-muted);margin-bottom:.8rem}
+.strip-top b{color:var(--thread);font:600 .7rem/1.4 var(--label);letter-spacing:.12em;text-transform:uppercase}
+.beads{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:3px;align-items:center;position:relative}
+.beads::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(230,196,116,.35)}
+.bead{position:relative;display:block;height:22px;border-radius:3px;background:color-mix(in srgb,var(--era) 55%,#0A0F22)}
+.bead:hover{background:var(--era)}
+.bead[aria-current="page"]{background:var(--thread);box-shadow:0 0 12px var(--thread);height:30px}
+.bead.birth::after{content:"";position:absolute;left:50%;top:-7px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--thread)}
+.strip-legend{display:flex;justify-content:space-between;font:600 .6rem/1 var(--label);letter-spacing:.12em;color:var(--night-muted);margin-top:.55rem}
+
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding-block:1.6rem 3rem}
+.pager a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;background:var(--surface)}
+.pager a:hover{border-color:var(--gold)}
+.pager .label{color:var(--gold);display:block;margin-bottom:.3rem}
+.pager .next{text-align:right}
+.pager span.t{font:600 1.2rem/1.2 var(--display)}
+
+/* Tables (outline, credits) */
+.page{padding-block:2rem 3rem}
+.page h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:.6rem}
+.page>.inner>p{max-width:var(--measure);color:var(--muted)}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);margin-top:1.2rem}
+table{border-collapse:collapse;width:100%;min-width:56rem;font-size:.93rem}
+th,td{text-align:left;vertical-align:top;padding:.75rem .85rem;border-bottom:1px solid var(--line)}
+th{font:600 .68rem/1.2 var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);background:var(--bg)}
+td .t{font:600 1.1rem/1.2 var(--display)}
+td a{white-space:nowrap}
+.status{font:600 .7rem/1 var(--body);padding:.3rem .5rem;border-radius:999px;white-space:nowrap}
+.status.full{background:var(--gold);color:var(--bg)}
+.status.outline{border:1px dashed var(--muted);color:var(--muted)}
+.about{max-width:var(--measure)}
+.about h2{font-size:1.6rem;margin:2rem 0 .5rem}
+.about li+li{margin-top:.4rem}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padding-block:1.4rem 2rem}
+footer .inner{display:flex;gap:.5rem 1.5rem;flex-wrap:wrap;justify-content:space-between}
+.loading{padding:4rem 0;text-align:center;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:560px){.art img{max-height:56vh}.panel{width:8rem}.nav .hide-sm{display:none}.pager{grid-template-columns:1fr}.pager .next{text-align:left}}
+</style>
+
+<div id="review" class="review wrap" hidden><div class="inner"><span><b>Mockup for your review.</b> Dec 1, 24 and 31 are fully written and verified. The other 28 days are outlines.</span><a href="#outline">See the 31-day outline</a></div></div>
+<header class="bar wrap"><div class="inner">
+  <a class="brand" href="#home"><small>December · 31 days</small>Author and Finisher</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#home" data-route="home">Panorama</a>
+    <a href="#outline" data-route="outline" class="hide-sm">Outline</a>
+    <a href="#about" data-route="about" class="hide-sm">Sources</a>
+    <label class="hide-sm" for="jump" style="position:absolute;left:-9999px">Go to day</label>
+    <select id="jump" aria-label="Go to day"></select>
+  </nav>
+</div></header>
+<main id="app"><p class="loading">Loading…</p></main>
+<footer class="wrap"><div class="inner">
+  <span>Built only from official sources of The Church of Jesus Christ of Latter-day Saints. Every quote links to its source.</span>
+  <span><a href="#credits">Image credits</a> · <a href="#about">Sources and method</a></span>
+</div></footer>
+
+<script>
+(() => {
+  const app = document.getElementById("app");
+  const jump = document.getElementById("jump");
+  let DATA = null;
+  const pad = n => String(n).padStart(2, "0");
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const eraColors = ["#9C8CE0","#7FA2E8","#6CB3D9","#62BDBF","#6FC09A","#8EC27A","#B8C36A","#D6BE62","#E3B866","#F0C676","#F3D08E","#F7DDAA","#FBEBCC"];
+  const eraIndex = id => DATA.eras.findIndex(e => e.id === id);
+  const eraOf = id => DATA.eras[eraIndex(id)];
+  const tenseLabel = {did: "What He did", does: "What He is doing", will: "What He will do"};
+
+  // Reveal mode: "all" shows every day; "daily" veils days after today's date in December.
+  let mode = "all";
+  try { mode = localStorage.getItem("reveal") || "all"; } catch (e) {}
+  const today = new Date();
+  const openDay = today.getMonth() === 11 ? today.getDate() : (today.getMonth() === 0 ? 31 : 0);
+  const veiled = d => mode === "daily" && d > openDay;
+
+  function setTitle(t) { document.title = t ? `${t} · Author and Finisher` : "Author and Finisher"; }
+  function markNav(route) {
+    document.querySelectorAll(".nav a[data-route]").forEach(a => { if (a.dataset.route === route) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  }
+
+  function home() {
+    const m = DATA.meta;
+    const groups = DATA.eras.map((e, i) => ({ e, i, days: DATA.days.filter(d => d.era === e.id) })).filter(g => g.days.length);
+    let track = "";
+    for (const g of groups) {
+      track += `<div class="era" style="--era:${eraColors[g.i]}"><div class="era-name">${esc(g.e.name)}<span>${esc(g.e.when)}</span></div><div class="panels">`;
+      for (const d of g.days) {
+        const v = veiled(d.day);
+        track += `<a class="panel${d.day === 24 ? " birth" : ""}${v ? " veiled" : ""}" href="#day-${pad(d.day)}" aria-label="Day ${d.day}, ${esc(d.date)}: ${esc(d.title)}${v ? " (opens " + esc(d.date) + ")" : ""}">
+          <div class="frame"><img src="${esc(d.image.thumb)}" alt="" loading="lazy" width="480" height="640">${d.day === 24 ? `<span class="pill">His birth</span>` : (d.status === "full" ? `<span class="pill">Ready</span>` : "")}</div>
+          <div class="dot" aria-hidden="true"></div>
+          <span class="num">${esc(d.date)}</span><span class="t">${v ? "Opens " + esc(d.date) : esc(d.title)}</span></a>`;
+        if (d.day === m.youAreHereAfterDay) track += `</div></div><div class="here" aria-label="You are here: today"><span class="pin">You are<br>here</span><span class="stem"></span></div><div class="era" style="--era:${eraColors[g.i]}"><div class="era-name" style="visibility:hidden">.</div><div class="panels">`;
+      }
+      track += `</div></div>`;
+    }
+    app.innerHTML = `
+    <section class="sky wrap"><div class="inner">
+      <div class="hero">
+        <span class="label">December 1 – 31 · Jesus Christ</span>
+        <h1>Author and Finisher</h1>
+        <p class="lede">${esc(m.tagline)}</p>
+        <p class="thesis">“${esc(m.thesis.text)}”<cite><a href="${esc(m.thesis.url)}" target="_blank" rel="noopener">${esc(m.thesis.cite)}</a></cite></p>
+      </div>
+      <div class="pano-wrap">
+        <div class="pano-head">
+          <div><h2>The panorama</h2><p>From before the world was to the end of His work, one thread of light runs through every age. Each day adds a scene.</p></div>
+          <div class="pano-tools">
+            <div class="toggle" role="group" aria-label="How to show the days">
+              <button type="button" data-mode="all" aria-pressed="${mode === "all"}">Show every day</button>
+              <button type="button" data-mode="daily" aria-pressed="${mode === "daily"}">Reveal day by day</button>
+            </div>
+            <button class="arrow" type="button" data-scroll="-1" aria-label="Scroll back">‹</button>
+            <button class="arrow" type="button" data-scroll="1" aria-label="Scroll forward">›</button>
+          </div>
+        </div>
+        <div class="pano" id="pano" tabindex="0" aria-label="Panorama of all 31 days"><div class="track">${track}</div></div>
+        <div class="frameline">
+          <p><q>${esc(m.frame.text)}</q><br><a href="${esc(m.frame.url)}" target="_blank" rel="noopener">${esc(m.frame.cite)}</a></p>
+          <p><q>${esc(m.plan.text)}</q><br><a href="${esc(m.plan.url)}" target="_blank" rel="noopener">${esc(m.plan.cite)}</a></p>
+        </div>
+      </div>
+    </div></section>`;
+    app.querySelectorAll(".toggle button").forEach(b => b.addEventListener("click", () => {
+      mode = b.dataset.mode; try { localStorage.setItem("reveal", mode); } catch (e) {}
+      const x = document.getElementById("pano").scrollLeft; home(); document.getElementById("pano").scrollLeft = x;
+    }));
+    app.querySelectorAll("[data-scroll]").forEach(b => b.addEventListener("click", () => {
+      const p = document.getElementById("pano"); p.scrollBy({left: Number(b.dataset.scroll) * p.clientWidth * 0.8, behavior: "smooth"});
+    }));
+    setTitle(""); markNav("home");
+  }
+
+  function strip(cur) {
+    const d = DATA.days[cur - 1], e = eraOf(d.era);
+    const beads = DATA.days.map(x => `<a class="bead${x.day === 24 ? " birth" : ""}" style="--era:${eraColors[eraIndex(x.era)]}" href="#day-${pad(x.day)}" title="${esc(x.date)}: ${esc(x.title)}" aria-label="${esc(x.date)}: ${esc(x.title)}"${x.day === cur ? ' aria-current="page"' : ""}></a>`).join("");
+    return `<div class="strip"><div class="strip-top"><span><b>Where today fits</b></span><span>${esc(e.name)} · ${esc(e.when)}</span></div>
+      <div class="beads">${beads}</div>
+      <div class="strip-legend"><span>Before the world</span><span>His birth ★ Dec 24</span><span>His work finished</span></div></div>`;
+  }
+
+  function dayPage(n) {
+    const d = DATA.days[n - 1]; if (!d) return home();
+    const e = eraOf(d.era);
+    const prev = DATA.days[n - 2], next = DATA.days[n];
+    const img = d.image;
+    const credit = `<a href="${esc(img.page)}" target="_blank" rel="noopener">${esc(img.title)}</a>${img.artist ? ", by " + esc(img.artist) : ""} · Gospel Media Library`;
+    let body = "";
+    if (d.status === "full") {
+      body = `
+      <div class="sec"><span class="label">${tenseLabel[d.tense]}</span><p class="summary">${esc(d.summary)}</p></div>
+      <div class="sec"><span class="label">The story</span><div class="story"><h3>${esc(d.story.title)}</h3><p>${esc(d.story.text)}</p>
+        <p class="src">From <a href="${esc(d.story.source.url)}" target="_blank" rel="noopener">${esc(d.story.source.ref)}</a></p></div></div>
+      <div class="sec"><span class="label">Key words</span>${d.quotes.map(q => `<blockquote><p>“${esc(q.text)}”</p><cite><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.cite)}</a></cite></blockquote>`).join("")}</div>
+      <div class="sec"><span class="label">Read it yourself</span><div class="chips">${d.read.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.ref)}</a>`).join("")}</div></div>`;
+    } else {
+      body = `
+      <div class="sec"><span class="label">${tenseLabel[d.tense]}</span><p class="summary">${esc(d.summary)}</p><span class="draft">Draft outline · full page comes after your review</span></div>
+      <div class="sec"><span class="label">Planned story</span><div class="story"><h3>${esc(d.story.title)}</h3><p class="src">From <a href="${esc(d.story.source.url)}" target="_blank" rel="noopener">${esc(d.story.source.ref)}</a></p></div></div>
+      <div class="sec"><span class="label">Planned key words</span><ul class="outline-list">${d.quoteRefs.map(q => `<li>${esc(q)}</li>`).join("")}</ul></div>
+      <div class="sec"><span class="label">Read it yourself</span><div class="chips">${d.read.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.ref)}</a>`).join("")}</div></div>`;
+    }
+    const side = `
+      ${d.forYou ? `<div class="note"><span class="label">For you</span><p>${esc(d.forYou)}</p>${d.forYouSource ? `<small>Source: <a href="${esc(d.forYouSource.url)}" target="_blank" rel="noopener">${esc(d.forYouSource.ref)}</a></small>` : ""}</div>` : ""}
+      ${d.ponder ? `<div class="note ponder"><span class="label">Ponder</span><p>${esc(d.ponder)}</p></div>` : ""}
+      ${d.jtc ? `<div class="note"><span class="label">Go deeper</span><p><a href="${esc(d.jtc.url)}" target="_blank" rel="noopener">Jesus the Christ, chapter ${d.jtc.chapter}</a><br>${esc(d.jtc.title)}</p></div>` : ""}`;
+    app.innerHTML = `
+    <article class="wrap"><div class="inner">
+      <header class="dayhead">
+        <div class="crumbs"><span class="label">${esc(d.date)}</span><span class="label">Day ${d.day} of 31</span><span class="label">${esc(e.name)}</span></div>
+        <h1>${esc(d.title)}</h1>
+      </header>
+      <figure class="art"><img src="${esc(img.src)}" alt="${esc(img.title)}" width="${img.w}" height="${img.h}"><figcaption>${credit}</figcaption></figure>
+      ${strip(n)}
+      <div class="read"><div>${body}</div><aside class="side">${side}</aside></div>
+      <nav class="pager" aria-label="Previous and next day">
+        ${prev ? `<a href="#day-${pad(prev.day)}"><span class="label">‹ ${esc(prev.date)}</span><span class="t">${esc(prev.title)}</span></a>` : `<a href="#home"><span class="label">‹ Back</span><span class="t">The panorama</span></a>`}
+        ${next ? `<a class="next" href="#day-${pad(next.day)}"><span class="label">${esc(next.date)} ›</span><span class="t">${esc(next.title)}</span></a>` : `<a class="next" href="#home"><span class="label">Finish ›</span><span class="t">See the whole panorama</span></a>`}
+      </nav>
+    </div></article>`;
+    setTitle(d.title); markNav(""); jump.value = String(n);
+  }
+
+  function outline() {
+    const rows = DATA.days.map(d => `<tr>
+      <td><a href="#day-${pad(d.day)}">${esc(d.date)}</a></td>
+      <td>${esc(eraOf(d.era).name)}</td>
+      <td><span class="t">${esc(d.title)}</span><br><span style="color:var(--muted)">${esc(d.summary)}</span></td>
+      <td>${esc(d.story.title)}<br><a href="${esc(d.story.source.url)}" target="_blank" rel="noopener">${esc(d.story.source.ref)}</a></td>
+      <td>${d.status === "full" ? d.quotes.map(q => esc(q.cite)).join("<br>") : d.quoteRefs.map(esc).join("<br>")}</td>
+      <td>${d.jtc ? `<a href="${esc(d.jtc.url)}" target="_blank" rel="noopener">Ch. ${d.jtc.chapter}</a>` : "—"}</td>
+      <td><span class="status ${d.status}">${d.status === "full" ? "Written" : "Outline"}</span></td></tr>`).join("");
+    app.innerHTML = `<section class="page wrap"><div class="inner">
+      <span class="label" style="color:var(--gold)">For your review</span>
+      <h1>The 31-day outline</h1>
+      <p>Each day has a title, a short summary, one true story from the scriptures or Church history, planned key quotes and readings. Every reference here was checked against the current text on the Church’s website. Tell me what to change before the full build.</p>
+      <div class="tablebox"><table><thead><tr><th>Day</th><th>Era</th><th>Title and summary</th><th>Story</th><th>Key words</th><th>Jesus the Christ</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>
+    </div></section>`;
+    setTitle("Outline"); markNav("outline");
+  }
+
+  function about() {
+    app.innerHTML = `<section class="page wrap"><div class="inner about">
+      <span class="label" style="color:var(--gold)">Sources and method</span>
+      <h1>How this was made</h1>
+      <p>Everything here comes from official sources of The Church of Jesus Christ of Latter-day Saints, read directly on churchofjesuschrist.org.</p>
+      <h2>Sources used</h2>
+      <ul>
+        <li>The scriptures: Bible (King James Version), Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Bible Dictionary and Guide to the Scriptures</li>
+        <li><i>Jesus the Christ</i> by James E. Talmage</li>
+        <li>“The Living Christ: The Testimony of the Apostles”</li>
+        <li>General conference talks and First Presidency Christmas devotionals</li>
+        <li><i>Gospel Principles</i>, Topics and Questions, <i>Saints</i>, and the <i>For the Strength of Youth</i> magazine</li>
+      </ul>
+      <h2>How quotes are checked</h2>
+      <p>Every quote is copied from its source page and then checked again, word for word, by a script that re-reads the live page. On the last check, all 44 quotes and quoted phrases in the written days matched.</p>
+      <h2>Images</h2>
+      <p>All images come from the Church’s Gospel Media Library. The Church’s terms say that, unless otherwise indicated, individuals may post this material on another website “for their own personal, noncommercial use.” This project uses only images with no extra restriction, such as “Do Not Copy” or “Church Use Only,” and each image links back to its page. See <a href="#credits">image credits</a>.</p>
+      <h2>Dates</h2>
+      <p>December 24 is used to celebrate His birth. The scriptures do not give the calendar date, and this site makes no claim about it.</p>
+    </div></section>`;
+    setTitle("Sources"); markNav("about");
+  }
+
+  function credits() {
+    const rows = DATA.days.map(d => `<tr><td><a href="#day-${pad(d.day)}">${esc(d.date)}</a></td><td>${esc(d.image.title)}</td><td>${esc(d.image.artist || "—")}</td><td><a href="${esc(d.image.page)}" target="_blank" rel="noopener">Media Library page</a></td></tr>`).join("");
+    app.innerHTML = `<section class="page wrap"><div class="inner">
+      <span class="label" style="color:var(--gold)">Image credits</span>
+      <h1>Artwork</h1>
+      <p>All artwork is from the Gospel Media Library of The Church of Jesus Christ of Latter-day Saints and is used for personal, noncommercial purposes under the Church’s terms. Tap a link to see the original and its full credit.</p>
+      <div class="tablebox"><table><thead><tr><th>Day</th><th>Title</th><th>Artist</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>
+    </div></section>`;
+    setTitle("Image credits"); markNav("");
+  }
+
+  function route() {
+    const h = location.hash.replace("#", "");
+    const m = h.match(/^day-(\d{1,2})$/);
+    if (m) dayPage(Math.min(31, Math.max(1, Number(m[1]))));
+    else if (h === "outline") outline();
+    else if (h === "about") about();
+    else if (h === "credits") credits();
+    else home();
+    if (!m) jump.value = "";
+    window.scrollTo(0, 0);
+  }
+
+  fetch("days.json").then(r => r.json()).then(data => {
+    DATA = data;
+    jump.innerHTML = `<option value="">Go to a day…</option>` + DATA.days.map(d => `<option value="${d.day}">${esc(d.date)} · ${esc(d.title)}</option>`).join("");
+    jump.addEventListener("change", () => { if (jump.value) location.hash = "day-" + pad(jump.value); });
+    document.getElementById("review").hidden = !DATA.meta.mockup;
+    window.addEventListener("hashchange", route);
+    route();
+  }).catch(() => { app.innerHTML = `<p class="loading">The content file could not be loaded. Reload the page to try again.</p>`; });
+})();
+</script>

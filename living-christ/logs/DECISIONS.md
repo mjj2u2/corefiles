@@ -1,0 +1,12 @@
+# Decisions
+
+| Date | Decision | Why |
+|---|---|---|
+| 2026-11-26 | Started work after the user said "Go", without waiting for answers to the open questions; logged assumptions in QUESTIONS.md | The user wants momentum, and the mockup is the correction point |
+| 2026-11-26 | Use only Media Library images with no "DO NOT COPY", "Church use … only" or "online viewing only" note; link each image back to its Media Library page | Media Library FAQ: images may be used for "noncommercial, personal, and Church-related purposes unless otherwise indicated"; for websites "we ask that you link the image back to where you found it" |
+| 2026-11-26 | Use the IIIF URL pattern `/imgs/<id>/full/!<w>,/0/default` for responsive sizes | This is the same image server the Church site uses |
+| 2026-11-26 | Store content in a data file separate from the template | Lets the user correct text without touching code (from the brief) |
+| 2026-11-26 | Image rule tightened: only ipCode CODE_0/CODE_0MR and not hideDownload | The site's own rights codes mark some Gospel Art Book images "Do Not Copy" or "Church Use Only" even when the description doesn't say so |
+| 2026-11-26 | Replaced 8 restricted picks (days 2, 3, 16, 17, 23, 24, 26, 29) | Failed the rights check |
+| 2026-11-26 | Day 23 = the road to Bethlehem plus Nephi's night of prayer, with quote 3 Ne 1:13; Day 24 quotes = Luke 2:10–11, JtC ch. 8, Christensen | Avoids repeating a quote, and keeps the "night before" accurate (3 Ne 1:19) |
+| 2026-11-26 | Month bookends: "author and finisher of our faith" (Heb. 12:2) and D&C 19:1 "Alpha and Omega … the beginning and the end" | Gives the panorama its frame; President Oaks uses Heb. 12:2 in "Kingdoms of Glory" |
