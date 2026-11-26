@@ -219,6 +219,8 @@ blockquote.kw+blockquote.kw{margin-top:1.5rem}
 blockquote.kw p{margin:0;font:500 1.36rem/1.42 var(--display)}
 blockquote.kw cite{display:block;margin-top:.45rem;font:500 .64rem/1.5 var(--caps);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-lo)}
 blockquote.kw cite a{text-decoration:none}
+blockquote.kw p.plain{margin-top:.55rem;font:400 1.02rem/1.5 var(--body);color:var(--ink-soft)}
+blockquote.kw p.plain span{font:500 .58rem/1 var(--caps);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-lo);margin-right:.4rem}
 .side{display:flex;flex-direction:column;gap:1.1rem;align-self:start;position:sticky;top:5.5rem}
 @media (max-width:900px){.side{position:static}}
 .note{padding:1.3rem 1.3rem}
@@ -283,7 +285,7 @@ footer a{color:var(--gold-hi)}
   <symbol id="star" viewBox="0 0 20 20"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z" fill="currentColor"/></symbol>
 </svg>
 
-<div id="review" class="review wrap" hidden><div class="inner"><span><b>Mockup for your review.</b> New plan: each day pairs a shadow with its fulfillment in His life. Dec 1, 24 and 31 are fully written; the rest are verified outlines.</span><a href="#outline">31-day outline ›</a></div></div>
+<div id="review" class="review wrap" hidden><div class="inner"><span><b>Mockup for your review.</b> Dec 1, 24 and 31 now use simpler, warmer wording, with an “In plain words” line under each quote. Is this the right voice?</span><a href="#outline">31-day outline ›</a></div></div>
 <header class="topbar wrap"><div class="inner">
   <a class="brand" href="#home" aria-label="Author and Finisher home"><svg aria-hidden="true"><use href="#seal"/></svg><span class="brand-word"><small>Thirty-one days with</small>Author &amp; Finisher</span></a>
   <nav class="topnav" aria-label="Main">
@@ -455,7 +457,7 @@ footer a{color:var(--gold-hi)}
         <article class="leaf card"><div class="gallery"><img src="${esc(d.imageFulfillment.src)}" alt="${esc(d.imageFulfillment.title)}" width="${d.imageFulfillment.w}" height="${d.imageFulfillment.h}"></div><p class="cap">${credit(d.imageFulfillment)}</p>
           <p class="kicker">In His Life · Jesus the Christ ${esc(jt)}</p>${d.fulfillment.title ? `<h3>${esc(d.fulfillment.title)}</h3>` : ""}<p>${esc(d.fulfillment.text)}</p>${chipsOf(d.fulfillment.refs)}</article>
       </div>
-      <div class="link-card card"><p class="kicker">The Link</p><p>${esc(d.link.text)}</p>${chipsOf(d.link.sources)}</div>`;
+      <div class="link-card card"><p class="kicker">How They Connect</p><p>${esc(d.link.text)}</p>${chipsOf(d.link.sources)}</div>`;
     } else {
       top = `<figure class="single" style="margin:0 auto"><div class="gallery"><img src="${esc(d.image.src)}" alt="${esc(d.image.title)}" width="${d.image.w}" height="${d.image.h}"></div><figcaption class="cap" style="margin-top:.6rem;font-style:italic;color:var(--ink-soft);font-size:.88rem">${credit(d.image)}</figcaption></figure>`;
       if (d.shadow) top += `<div class="link-card card"><p class="kicker">${esc(d.shadow.title)}</p><p>${esc(d.shadow.text)}</p>${chipsOf(d.shadow.refs)}</div>`;
@@ -464,7 +466,7 @@ footer a{color:var(--gold-hi)}
     if (d.status === "full") {
       body += `<div class="sec"><p class="kicker">${tenseLabel[d.tense]}</p><p class="summary">${esc(d.summary)}</p></div>`;
       if (d.story) body += `<div class="sec"><p class="kicker">The Story</p><div class="story card"><h3>${esc(d.story.title)}</h3><p>${esc(d.story.text)}</p><p class="src">From ${ext(d.story.source.url, d.story.source.ref)}</p></div></div>`;
-      body += `<div class="sec"><p class="kicker">Key Words</p>${d.quotes.map(q => `<blockquote class="kw"><p>“${esc(q.text)}”</p><cite>${ext(q.url, q.cite)}</cite></blockquote>`).join("")}</div>`;
+      body += `<div class="sec"><p class="kicker">Key Words</p>${d.quotes.map(q => `<blockquote class="kw"><p>“${esc(q.text)}”</p><cite>${ext(q.url, q.cite)}</cite>${q.plain ? `<p class="plain"><span>In plain words</span> ${esc(q.plain)}</p>` : ""}</blockquote>`).join("")}</div>`;
       body += `<div class="sec"><p class="kicker">Read It Yourself</p>${chipsOf(d.read)}</div>`;
     } else {
       body += `<div class="sec"><p class="kicker">${tenseLabel[d.tense]}</p><p class="summary">${esc(d.summary)}</p>${d.note ? `<p class="src">${esc(d.note)}${d.noteSource ? " " + ext(d.noteSource.url, "Source") : ""}</p>` : ""}<span class="draft">Verified outline · full page after your review</span></div>`;

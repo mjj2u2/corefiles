@@ -9,3 +9,5 @@
 | 5 | Chronology changes vs. the draft table: brother of Jared moved to Day 9 (before Abraham); Abinadi to Day 17 and King Benjamin to Day 18. OK? | Open | |
 | 6 | Images: the Church restricts some famous paintings (for example Hofmann's *Christ's Image*, Bloch's *Birth of Jesus*, Brickey's *Road to Bethlehem*, Liz Lemon Swindle's works), so the app uses only unrestricted images. Any specific painting you'd like, if its rights allow? | Open | |
 | 7 | Story style: each day uses a true account from the scriptures or Church history, with no invented stories. Do you also want a short modern-day teen example per day, taken only from Church magazines or talks? | Open | |
+| 8 | What does "relatable" mean? | Answered 2026-11-26 | **Simpler, warmer wording**: a teen's everyday voice, short sentences, plain words, everyday examples (phones, school, friends). The user did NOT pick the teen-story or "try this" options. They want the 3 samples redone first, before the full build. |
+| 9 | Is the new voice on Dec 1, 24 and 31 right? | Open (asked 2026-11-26) | |

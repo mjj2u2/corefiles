@@ -1,6 +1,13 @@
 # Task Log
 Newest first.
 
+## 2026-11-26 — Session 2b (voice)
+- The user asked for it to be "relatable" and chose **simpler, warmer wording**, with the 3 samples redone first.
+- Rewrote Dec 1, 24 and 31 (summary, Then, In His life, How They Connect, story, For you, Ponder) in a teen voice and added `plain` glosses to all 9 key quotes. verify_refs: days 1/24/31 have 0 problems. verify_quotes: 44/44.
+- UI: "In plain words" line under quotes; "How They Connect" label; review banner asks whether the voice is right.
+- Republished (version 3).
+- **Next:** once the user approves the voice, write the other 28 days fully in this voice.
+
 ## 2026-11-26 — Session 2 (mockup v2)
 **User answers:** the Santa app is North Pole Post (https://p.mj42.net/north-pole-post/, source in `mjj2u2/apps/north-pole-post/`, attached read-only with the user's OK). For the arc, the user chose **Shadow + fulfillment**, using *Jesus the Christ* as the roadmap.
 
