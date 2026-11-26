@@ -11,3 +11,7 @@
 - Image page `legalText`: "Unless otherwise indicated, individuals may post material from the Gospel Media portion of this site to another website or on a computer network for their own personal, noncommercial use. This right can be revoked at any time and for any reason."
 - The `creditLine` field was empty for all 31 picks. Credit with title, artist (from the description, when given), "Gospel Media Library" and a link.
 - Newer conference talks (2023+) use hashed paragraph ids such as `p_lPiWz` instead of `p1`; fetch_source.py handles both.
+- Come, Follow Me OT 2026 is at `/study/manual/come-follow-me-for-home-and-church-old-testament-2026/NN` (01–52). Lesson 01 cites Moses 6:63 and the Guide to the Scriptures "Types or symbols of Christ" (in `/study/scriptures/gs/jesus-christ`, section title15). Use these to justify shadow pairings.
+- No unrestricted Media Library images exist for the Temptation, the Transfiguration, the Passover meal, manna or Jonah (the Jonah image is hideDownload). Pairings were adjusted to scenes with usable art.
+- The Media Library has no search API; only `/media/api/getcollection`. Useful extra collections: `bible-images-the-life-of-jesus-christ` (and its sub-collections: miracles, teachings, final events, nativity, acts).
+- On the design: images with width/height attributes need `height:auto` in CSS, or aspect-ratio and object-fit crops won't apply (this caused stretched panels in the first v2 render).

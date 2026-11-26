@@ -1,6 +1,24 @@
 # Task Log
 Newest first.
 
+## 2026-11-26 — Session 2 (mockup v2)
+**User answers:** the Santa app is North Pole Post (https://p.mj42.net/north-pole-post/, source in `mjj2u2/apps/north-pole-post/`, attached read-only with the user's OK). For the arc, the user chose **Shadow + fulfillment**, using *Jesus the Christ* as the roadmap.
+
+**Done**
+- Studied North Pole Post (index.html, styles.css): Cinzel caps, gold foil + shimmer, double gold frames, flourish SVG, roman numerals, paper/velvet bands, starry tracker with route and countdown. Recreated it in a reverent key: midnight lapis instead of cranberry, **no script fonts**, starlight instead of snow, and an Alpha–Omega star seal.
+- Mapped all 42 JtC chapters (section headings in `research/jtc-sections.txt`) and the 52 Come, Follow Me OT 2026 lessons (`research/cfm-ot-2026-lessons.txt`).
+- New 31-day plan: Dec 1–23 each pair a **Then** (shadow, chronological by era) with **In His life** (fulfillment, tagged with JtC chapters) and **The Link** (why they match, with sources). Dec 24 = birth. Dec 25–31 = Resurrection → Millennium. **All 42 JtC chapters are covered** (the generator asserts it).
+- Pairings backed by Church sources: Moses 6:63 (the principle); the Guide to the Scriptures list "Types or symbols of Christ" (Passover lamb, manna, rock/living water, brass serpent, Adam's sacrifice); scripture links (John 3:14; John 6:32; 3 Ne 15:5; Matt 11:10; Matt 1:22–23; John 8:56; Luke 4:25–26); CFM 2026 lesson 12 (Joseph ↔ Luke 4:18).
+- Images: two per day for Days 1–23 (54 total). All CODE_0/CODE_0MR, rights re-checked.
+- New tool `tools/verify_refs.py`: fetches every reference and checks every “quoted phrase” in the day texts against that day's sources. **237 refs, 128 phrases: 0 problems.** verify_quotes.py: 44/44.
+- Rebuilt `app/index.html`: hero with starfield canvas and Christmas Eve countdown, ribbon, "How the Picture Is Painted" steps, panorama with shadow plus fulfillment thumbnail, journey route with today star, witnesses band, day diptych (Then › In His life + The Link), **Roadmap page** (#roadmap), outline, sources, credits.
+- **Republished** to https://claude.ai/artifact/RyrwJYcd4rDED1khP4fSKJ (version 2).
+
+**Next (after review)**
+- Write Days 2–23 and 25–30 in full: summary, 2–3 verified quotes, read list, For you, Ponder. Then set meta.mockup=false and republish.
+- Open question #7 (modern teen example per day) is still unanswered.
+
+
 ## 2026-11-26 — Session 1
 **Done**
 - Wrote the build prompt (`prompts/christ-december-app-prompt.md`).

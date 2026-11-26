@@ -20,5 +20,5 @@ for it in picks:
     bad = re.search(r'DO NOT COPY|Church use|purposes only|online viewing only', it.get('credit',''), re.I)
     it['ok'] = it['ipCode'] != 'CODE_4' and not it['hideDownload'] and not bad
     it.pop('flags', None)
-    print(it['day'], it['ok'], it['ipCode'], it['hideDownload'], it['useInEntiretyRequired'], '|', it['creditLine'][:70], '|', it['title'][:45])
+    print(it['day'], it.get('role',''), it['ok'], it['ipCode'], it['hideDownload'], it['useInEntiretyRequired'], '|', it['creditLine'][:70], '|', it['title'][:45])
 json.dump(picks, open(p,'w'), indent=1, ensure_ascii=False)

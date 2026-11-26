@@ -2,8 +2,8 @@
 
 | # | Question | Status | Answer |
 |---|---|---|---|
-| 1 | Where is the "Santa app" style reference? It isn't in this repo or in the claude.ai artifacts list. | Open | |
-| 2 | Arc balance: with the birth on Dec 24, only 7 days remain for His youth, ministry, Atonement, Resurrection, Restoration and today, the Second Coming and the Millennium. Keep it, or give fewer days to the Old Testament? | Open; mockup uses the draft arc | |
+| 1 | Where is the "Santa app" style reference? | Answered 2026-11-26 | https://p.mj42.net/north-pole-post/ (behind the App Portal login). The source is in the `mjj2u2/apps` repo, `north-pole-post/`, attached read-only with the user's OK. |
+| 2 | Arc balance (only 7 days after Dec 24) | Answered 2026-11-26 | "No, whole month. From all sources defined, especially Jesus the Christ as a roadmap." The user chose **Shadow + fulfillment**: Dec 1–23 each pair a premortal or prophetic event (chronological by era) with the part of His mortal life it pointed to, and Jesus the Christ chapters drive each pairing. Birth stays Dec 24. Dec 25–31 cover the Resurrection → Millennium. |
 | 3 | Hosting: the mockup is a private claude.ai Artifact (shareable from its Share menu). Is that enough, or do you also want GitHub Pages? | Open | |
 | 4 | App name: the mockup is called "Author and Finisher" (Heb. 12:2, "Looking unto Jesus the author and finisher of our faith"). Keep it, or use "The Living Christ — A December Journey"? | Open | |
 | 5 | Chronology changes vs. the draft table: brother of Jared moved to Day 9 (before Abraham); Abinadi to Day 17 and King Benjamin to Day 18. OK? | Open | |

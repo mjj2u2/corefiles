@@ -7,6 +7,11 @@
    "cite": "“The Living Christ: The Testimony of the Apostles”",
    "url": "https://www.churchofjesuschrist.org/study/scriptures/the-living-christ-the-testimony-of-the-apostles/the-living-christ-the-testimony-of-the-apostles?lang=eng"
   },
+  "likeness": {
+   "text": "All things have their likeness, and all things are created and made to bear record of me.",
+   "cite": "Moses 6:63",
+   "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=eng&id=p63-p63#p63"
+  },
   "frame": {
    "text": "Looking unto Jesus the author and finisher of our faith",
    "cite": "Hebrews 12:2",
@@ -18,6 +23,7 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dispensations?lang=eng"
   },
   "youAreHereAfterDay": 29,
+  "birthDay": 24,
   "mockup": true
  },
  "eras": [
@@ -59,17 +65,22 @@
   {
    "id": "moses",
    "name": "Dispensation of Moses",
-   "when": "Israel and the prophets"
+   "when": "Out of Egypt"
   },
   {
-   "id": "nephite",
-   "name": "The Nephites",
-   "when": "Prophets in the Americas"
+   "id": "israel",
+   "name": "Kings and Prophets of Israel",
+   "when": "David, Elijah, Isaiah"
+  },
+  {
+   "id": "foretold",
+   "name": "Prophets Who Foretold Him",
+   "when": "In the Old World and the Americas"
   },
   {
    "id": "meridian",
    "name": "Meridian of Time",
-   "when": "His mortal life"
+   "when": "His birth, death and Resurrection"
   },
   {
    "id": "fulness",
@@ -89,15 +100,53 @@
  ],
  "days": [
   {
-   "title": "In the Beginning, He Was There",
+   "era": "premortal",
+   "title": "With the Father from the Beginning",
    "summary": "Before this earth was made, you lived with Heavenly Father as His spirit child. Jesus Christ was there too. He was the Firstborn of the Father in the spirit, and He was known as Jehovah. He loved His Father perfectly and was chosen before the foundation of the world to be our Savior. His story did not begin in Bethlehem, and neither did His work for you.",
-   "story": {
-    "title": "A Prayer That Remembered",
-    "source": {
-     "ref": "John 17:1–5",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/17?lang=eng&id=p1-p5#p1"
-    },
-    "text": "It was the night before Gethsemane. Jesus had finished teaching His Apostles at the Last Supper. Then He “lifted up his eyes to heaven” and prayed to His Father. In that prayer He said something amazing: “O Father, glorify thou me with thine own self with the glory which I had with thee before the world was.” Jesus remembered the glory He had with His Father before this earth was made. And even with Gethsemane and the cross only hours away, He told His Father, “I have finished the work which thou gavest me to do.” He knew where He came from, and He knew why He had come."
+   "shadow": {
+    "title": "The Firstborn",
+    "text": "Before the world was made, Jesus Christ lived with Heavenly Father. He said, “I was in the beginning with the Father, and am the Firstborn.” He was chosen and ordained to be our Savior, and He came to earth to do His Father’s will: “I came down from heaven, not to do mine own will, but the will of him that sent me.”",
+    "refs": [
+     {
+      "ref": "D&C 93:21–23",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p21-p23#p21"
+     },
+     {
+      "ref": "John 6:38",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=eng&id=p38-p38#p38"
+     },
+     {
+      "ref": "Abraham 3:22–26",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=p22-p26#p22"
+     }
+    ]
+   },
+   "fulfillment": {
+    "title": "About My Father’s Business",
+    "text": "When Jesus was twelve, His family went to Jerusalem for the Passover. On the way home, Mary and Joseph realized He was missing. After three days they found Him in the temple, “sitting in the midst of the doctors, both hearing them, and asking them questions,” and “all that heard him were astonished at his understanding and answers.” When His mother said they had been searching for Him, He answered, “Wist ye not that I must be about my Father’s business?” Even as a boy, He knew who His Father was and why He had come.",
+    "refs": [
+     {
+      "ref": "Luke 2:41–52",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p41-p52#p41"
+     }
+    ]
+   },
+   "link": {
+    "text": "The One who was “in the beginning with the Father” already knew, at twelve, whose Son He was. Talmage wrote that He was in His Father’s house, “particularly engaged in His Father’s business, the very work to which His Father had appointed Him.”",
+    "sources": [
+     {
+      "ref": "D&C 93:21",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p21-p21#p21"
+     },
+     {
+      "ref": "Luke 2:49",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p49-p49#p49"
+     },
+     {
+      "ref": "Jesus the Christ, chapter 9",
+      "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-9?lang=eng"
+     }
+    ]
    },
    "quotes": [
     {
@@ -142,24 +191,36 @@
      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/17?lang=eng&id=p1-p5#p1"
     },
     {
-     "ref": "Abraham 3:22–26",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=p22-p26#p22"
+     "ref": "Luke 2:41–52",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p41-p52#p41"
     },
     {
-     "ref": "1 Peter 1:19–20",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/1?lang=eng&id=p19-p20#p19"
+     "ref": "Abraham 3:22–26",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=p22-p26#p22"
     }
    ],
-   "jtc": {
-    "chapter": 2,
-    "title": "Preexistence and Foreordination of the Christ",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-2?lang=eng"
-   },
+   "jtc": [
+    {
+     "chapter": 2,
+     "title": "Preexistence and Foreordination of the Christ",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-2?lang=eng"
+    },
+    {
+     "chapter": 9,
+     "title": "The Boy of Nazareth",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-9?lang=eng"
+    }
+   ],
    "forYou": "You were there too. The Lord said, “Ye were also in the beginning with the Father” (D&C 93:23). The Savior you trusted then is the same Savior you can trust now.",
    "ponder": "If Jesus has been working for you since before the world was made, what does that tell you about how much He cares about your life today?",
-   "day": 1,
-   "era": "premortal",
    "status": "full",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Moses 1; Abraham 3",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/02?lang=eng"
+    }
+   ],
+   "day": 1,
    "date": "Dec 1",
    "tense": "did",
    "image": {
@@ -171,41 +232,79 @@
     "artist": "",
     "page": "https://www.churchofjesuschrist.org/media/image/young-star-cluster-31ab23f?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day01-f.jpg",
+    "thumb": "img/day01-f-sm.jpg",
+    "w": 1200,
+    "h": 884,
+    "title": "Boy Jesus in the Temple",
+    "artist": "Heinrich Hofmann",
+    "page": "https://www.churchofjesuschrist.org/media/image/christ-doctors-temple-art-lds-ab8563d?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 2,
    "era": "premortal",
    "status": "outline",
-   "title": "Here Am I, Send Me",
-   "summary": "In the Council in Heaven, the Father asked, “Whom shall I send?” Jesus answered, “Here am I, send me,” and gave the glory to the Father.",
-   "story": {
-    "title": "The Council in Heaven",
-    "source": {
-     "ref": "Abraham 3:22–28",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=p22-p28#p22"
-    }
+   "title": "My Beloved Son",
+   "shadow": {
+    "title": "",
+    "text": "In the Council in Heaven, Jesus said, “Here am I, send me,” and “Father, thy will be done.” The Father called Him “my Beloved Son … my Beloved and Chosen from the beginning.”",
+    "refs": [
+     {
+      "ref": "Abraham 3:22–27",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=p22-p27#p22"
+     },
+     {
+      "ref": "Moses 4:1–2",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4?lang=eng&id=p1-p2#p1"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Abraham 3:27",
-    "Moses 4:2",
-    "Gospel Principles, ch. 3"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "At His baptism the Father spoke again from heaven: “This is my beloved Son, in whom I am well pleased.”",
+    "refs": [
+     {
+      "ref": "Matthew 3:13–17",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=eng&id=p13-p17#p13"
+     }
+    ]
+   },
+   "link": {
+    "text": "The Son who said “thy will be done” before the world was came to be baptized “to fulfil all righteousness,” and the Father named Him “beloved” in both places.",
+    "sources": [
+     {
+      "ref": "Moses 4:2",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4?lang=eng&id=p2-p2#p2"
+     },
+     {
+      "ref": "Matthew 3:15–17",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=eng&id=p15-p17#p15"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Abraham 3:22–28",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=eng&id=p22-p28#p22"
+     "chapter": 2,
+     "title": "Preexistence and Foreordination of the Christ",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-2?lang=eng"
     },
     {
-     "ref": "Moses 4:1–4",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4?lang=eng&id=p1-p4#p1"
+     "chapter": 10,
+     "title": "In the Wilderness of Judea",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-10?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 2,
-    "title": "Preexistence and Foreordination of the Christ",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-2?lang=eng"
-   },
+   "summary": "At His baptism the Father spoke again from heaven: “This is my beloved Son, in whom I am well pleased.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Moses 1; Abraham 3",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/02?lang=eng"
+    }
+   ],
+   "day": 2,
    "date": "Dec 2",
    "tense": "did",
    "image": {
@@ -217,41 +316,79 @@
     "artist": "Harry Anderson",
     "page": "https://www.churchofjesuschrist.org/media/image/jesus-christ-art-profile-love-56b4345?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day02-f.jpg",
+    "thumb": "img/day02-f-sm.jpg",
+    "w": 1200,
+    "h": 1523,
+    "title": "John the Baptist Baptizing Jesus",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/john-baptizes-christ-568a680?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 3,
    "era": "premortal",
    "status": "outline",
    "title": "We Chose Him",
-   "summary": "Satan sought to destroy our agency. We chose to follow Jesus Christ, and that choice is why we are here.",
-   "story": {
-    "title": "A young woman keeps a commitment and gives up a state competition (President Russell M. Nelson, Apr. 2017)",
-    "source": {
-     "ref": "Nelson, “Drawing the Power of Jesus Christ into Our Lives”",
-     "url": "https://www.churchofjesuschrist.org/study/general-conference/2017/04/drawing-the-power-of-jesus-christ-into-our-lives?lang=eng"
-    }
+   "shadow": {
+    "title": "",
+    "text": "Satan rebelled and “sought to destroy the agency of man.” There was war in heaven, and we chose to follow Jesus Christ.",
+    "refs": [
+     {
+      "ref": "Moses 4:3–4",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4?lang=eng&id=p3-p4#p3"
+     },
+     {
+      "ref": "Revelation 12:7–11",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/12?lang=eng&id=p7-p11#p7"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Revelation 12:11",
-    "Moses 4:3",
-    "Gospel Principles, ch. 3"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "After His baptism, the same adversary tempted Jesus in the wilderness. He answered every temptation with scripture: “Get thee hence, Satan.”",
+    "refs": [
+     {
+      "ref": "Matthew 4:1–11",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=eng&id=p1-p11#p1"
+     }
+    ]
+   },
+   "link": {
+    "text": "The Savior who led the faithful in the premortal war defeated the tempter again in mortality, and He shows us how to win too.",
+    "sources": [
+     {
+      "ref": "Revelation 12:11",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/12?lang=eng&id=p11-p11#p11"
+     },
+     {
+      "ref": "Matthew 4:10",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=eng&id=p10-p10#p10"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Revelation 12:7–11",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/12?lang=eng&id=p7-p11#p7"
+     "chapter": 2,
+     "title": "Preexistence and Foreordination of the Christ",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-2?lang=eng"
     },
     {
-     "ref": "Moses 4:1–4",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4?lang=eng&id=p1-p4#p1"
+     "chapter": 10,
+     "title": "In the Wilderness of Judea",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-10?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 2,
-    "title": "Preexistence and Foreordination of the Christ",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-2?lang=eng"
-   },
+   "summary": "After His baptism, the same adversary tempted Jesus in the wilderness. He answered every temptation with scripture: “Get thee hence, Satan.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: The Fall of Adam and Eve",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/04?lang=eng"
+    }
+   ],
+   "day": 3,
    "date": "Dec 3",
    "tense": "did",
    "image": {
@@ -263,41 +400,79 @@
     "artist": "Del Parson",
     "page": "https://www.churchofjesuschrist.org/media/image/jesus-children-334a1d2?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day03-f.jpg",
+    "thumb": "img/day03-f-sm.jpg",
+    "w": 1200,
+    "h": 800,
+    "title": "Jesus Leaves the Waters of Jordan",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/bible-videos-jesus-baptized-cbf2f89?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 4,
    "era": "creation",
    "status": "outline",
-   "title": "Jehovah, the Creator",
-   "summary": "Under the Father’s direction, Jesus Christ created this earth and “worlds without number.”",
-   "story": {
-    "title": "Moses sees the earth and its people",
-    "source": {
-     "ref": "Moses 1:27–39",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=eng&id=p27-p39#p27"
-    }
+   "title": "The Creator at a Wedding",
+   "shadow": {
+    "title": "",
+    "text": "Under the Father’s direction, Jesus Christ created the earth and “worlds without number.”",
+    "refs": [
+     {
+      "ref": "Moses 1:33",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=eng&id=p33-p33#p33"
+     },
+     {
+      "ref": "John 1:1–3",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=eng&id=p1-p3#p1"
+     }
+    ]
    },
-   "quoteRefs": [
-    "John 1:3",
-    "Moses 1:33, 39",
-    "Nelson, Apr. 2017: “Long before His mortal birth, Jesus was the great Jehovah”"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "At a wedding in Cana, He turned water into wine, “This beginning of miracles did Jesus in Cana of Galilee.”",
+    "refs": [
+     {
+      "ref": "John 2:1–11",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=eng&id=p1-p11#p1"
+     }
+    ]
+   },
+   "link": {
+    "text": "Talmage wrote that “all nature is miracle”: the Creator who makes grapes grow on the vine simply did it at once at Cana.",
+    "sources": [
+     {
+      "ref": "John 1:3",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=eng&id=p3-p3#p3"
+     },
+     {
+      "ref": "John 2:11",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=eng&id=p11-p11#p11"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "John 1:1–3",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=eng&id=p1-p3#p1"
+     "chapter": 4,
+     "title": "The Antemortal Godship of Christ",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-4?lang=eng"
     },
     {
-     "ref": "Moses 1:27–39",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=eng&id=p27-p39#p27"
+     "chapter": 11,
+     "title": "From Judea to Galilee",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-11?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 4,
-    "title": "The Antemortal Godship of Christ",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-4?lang=eng"
-   },
+   "summary": "At a wedding in Cana, He turned water into wine, “This beginning of miracles did Jesus in Cana of Galilee.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: The Creation",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/03?lang=eng"
+    }
+   ],
+   "day": 4,
    "date": "Dec 4",
    "tense": "did",
    "image": {
@@ -309,125 +484,234 @@
     "artist": "",
     "page": "https://www.churchofjesuschrist.org/media/image/earth-723716c?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day04-f.jpg",
+    "thumb": "img/day04-f-sm.jpg",
+    "w": 1200,
+    "h": 667,
+    "title": "Jesus at the Wedding Feast",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/bible-video-jesus-miracle-wine-c307c78?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 5,
    "era": "adam",
    "status": "outline",
-   "title": "The Fall and the Promise",
-   "summary": "Adam and Eve’s choice opened the way for us to be born. From the start, God promised a Redeemer.",
-   "story": {
-    "title": "Adam and Eve rejoice in the plan",
-    "source": {
-     "ref": "Moses 5:9–12",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/5?lang=eng&id=p9-p12#p9"
-    }
+   "title": "Behold the Lamb",
+   "shadow": {
+    "title": "",
+    "text": "An angel taught Adam that his sacrifices were “a similitude of the sacrifice of the Only Begotten of the Father.”",
+    "refs": [
+     {
+      "ref": "Moses 5:4–8",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/5?lang=eng&id=p4-p8#p4"
+     }
+    ]
    },
-   "quoteRefs": [
-    "2 Nephi 2:25–26",
-    "Moses 5:10–11"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "John the Baptist saw Jesus coming and cried, “Behold the Lamb of God, which taketh away the sin of the world.”",
+    "refs": [
+     {
+      "ref": "John 1:29–36",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=eng&id=p29-p36#p29"
+     }
+    ]
+   },
+   "link": {
+    "text": "Every lamb Adam offered pointed to the Lamb John pointed to.",
+    "sources": [
+     {
+      "ref": "Moses 5:7",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/5?lang=eng&id=p7-p7#p7"
+     },
+     {
+      "ref": "John 1:29",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=eng&id=p29-p29#p29"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "2 Nephi 2:22–27",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=eng&id=p22-p27#p22"
+     "chapter": 3,
+     "title": "The Need of a Redeemer",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-3?lang=eng"
     },
     {
-     "ref": "Moses 5:9–12",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/5?lang=eng&id=p9-p12#p9"
+     "chapter": 11,
+     "title": "From Judea to Galilee",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-11?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 3,
-    "title": "The Need of a Redeemer",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-3?lang=eng"
-   },
+   "summary": "John the Baptist saw Jesus coming and cried, “Behold the Lamb of God, which taketh away the sin of the world.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: The Fall of Adam and Eve",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/04?lang=eng"
+    },
+    {
+     "ref": "Guide to the Scriptures, “Jesus Christ: Types or symbols of Christ”",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=eng"
+    }
+   ],
+   "day": 5,
    "date": "Dec 5",
    "tense": "did",
    "image": {
     "src": "img/day05.jpg",
     "thumb": "img/day05-sm.jpg",
     "w": 1200,
-    "h": 1109,
-    "title": "Adam and Eve",
-    "artist": "Lowell Bruce Bennett",
-    "page": "https://www.churchofjesuschrist.org/media/image/adam-eve-1623179?lang=eng",
+    "h": 1824,
+    "title": "Adam and Eve Kneeling at an Altar",
+    "artist": "Del Parson",
+    "page": "https://www.churchofjesuschrist.org/media/image/adam-eve-altar-6752507?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day05-f.jpg",
+    "thumb": "img/day05-f-sm.jpg",
+    "w": 1200,
+    "h": 668,
+    "title": "I Have Need to Be Baptized of Thee",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-christ-baptism-3943564?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 6,
    "era": "adam",
    "status": "outline",
-   "title": "In Similitude of the Only Begotten",
-   "summary": "Adam offered sacrifices before he knew why. An angel taught him that they pointed to Jesus Christ.",
-   "story": {
-    "title": "“I know not, save the Lord commanded me”",
-    "source": {
-     "ref": "Moses 5:4–8",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/5?lang=eng&id=p4-p8#p4"
-    }
+   "title": "Born Again",
+   "shadow": {
+    "title": "",
+    "text": "God taught Adam that we must be “born again into the kingdom of heaven, of water, and of the Spirit.” Then Adam was baptized.",
+    "refs": [
+     {
+      "ref": "Moses 6:58–66",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=eng&id=p58-p66#p58"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Moses 5:6–8"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Jesus taught Nicodemus the same truth: “Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.”",
+    "refs": [
+     {
+      "ref": "John 3:1–17",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/3?lang=eng&id=p1-p17#p1"
+     }
+    ]
+   },
+   "link": {
+    "text": "The gospel Jesus taught Nicodemus is the same gospel taught to Adam, “the same in every age of the world.”",
+    "sources": [
+     {
+      "ref": "Moses 6:59",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=eng&id=p59-p59#p59"
+     },
+     {
+      "ref": "John 3:5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/3?lang=eng&id=p5-p5#p5"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Moses 5:4–8",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/5?lang=eng&id=p4-p8#p4"
+     "chapter": 3,
+     "title": "The Need of a Redeemer",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-3?lang=eng"
+    },
+    {
+     "chapter": 12,
+     "title": "Early Incidents in Our Lord’s Public Ministry",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-12?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 3,
-    "title": "The Need of a Redeemer",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-3?lang=eng"
-   },
+   "summary": "Jesus taught Nicodemus the same truth: “Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Genesis 5; Moses 6",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/05?lang=eng"
+    }
+   ],
+   "day": 6,
    "date": "Dec 6",
    "tense": "did",
    "image": {
     "src": "img/day06.jpg",
     "thumb": "img/day06-sm.jpg",
     "w": 1200,
-    "h": 1824,
-    "title": "Adam and Eve Kneeling at an Altar",
+    "h": 741,
+    "title": "Adam and Eve Teaching Their Children",
     "artist": "Del Parson",
-    "page": "https://www.churchofjesuschrist.org/media/image/adam-eve-altar-6752507?lang=eng",
+    "page": "https://www.churchofjesuschrist.org/media/image/adam-eve-teaching-children-93cf1a2?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day06-f.jpg",
+    "thumb": "img/day06-f-sm.jpg",
+    "w": 1200,
+    "h": 662,
+    "title": "Jesus Teaches of Being Born Again",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-christ-born-again-359c3a2?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 7,
    "era": "enoch",
    "status": "outline",
-   "title": "Zion and the Lamb",
-   "summary": "Enoch saw the day of the Son of Man and rejoiced: “The Righteous is lifted up, and the Lamb is slain from the foundation of the world.”",
-   "story": {
-    "title": "Enoch sees the Savior’s coming and the return of Zion",
-    "source": {
-     "ref": "Moses 7:47,  62–65",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=eng&id=p47-p65#p47"
-    }
+   "title": "The God Who Weeps",
+   "shadow": {
+    "title": "",
+    "text": "Enoch saw the God of heaven weep over His children, and asked, “How is it that thou canst weep?”",
+    "refs": [
+     {
+      "ref": "Moses 7:28–41",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=eng&id=p28-p41#p28"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Moses 7:47",
-    "Moses 7:62"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "At the tomb of His friend Lazarus, “Jesus wept.” Then He called, “Lazarus, come forth.”",
+    "refs": [
+     {
+      "ref": "John 11:1–45",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=eng&id=p1-p45#p1"
+     }
+    ]
+   },
+   "link": {
+    "text": "The God Enoch saw weeping came to earth and wept with Mary and Martha, and then He raised the dead.",
+    "sources": [
+     {
+      "ref": "Moses 7:28",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=eng&id=p28-p28#p28"
+     },
+     {
+      "ref": "John 11:35",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=eng&id=p35-p35#p35"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Moses 7:18–21",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=eng&id=p18-p21#p18"
-    },
-    {
-     "ref": "Moses 7:47–67",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=eng&id=p47-p67#p47"
+     "chapter": 28,
+     "title": "The Last Winter",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-28?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 42,
-    "title": "Jesus the Christ to Return (note on Enoch)",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-42?lang=eng"
-   },
+   "summary": "At the tomb of His friend Lazarus, “Jesus wept.” Then He called, “Lazarus, come forth.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Moses 7",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/06?lang=eng"
+    }
+   ],
+   "day": 7,
    "date": "Dec 7",
    "tense": "did",
    "image": {
@@ -439,77 +723,153 @@
     "artist": "",
     "page": "https://www.churchofjesuschrist.org/media/image/city-of-zion-taken-up-46d0e9f?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day07-f.jpg",
+    "thumb": "img/day07-f-sm.jpg",
+    "w": 1200,
+    "h": 800,
+    "title": "Life of Jesus Christ: Miracles - Dead Raised",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/miracles-of-jesus-mary-martha-1816dcc?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 8,
    "era": "noah",
    "status": "outline",
-   "title": "A Covenant Remembered",
-   "summary": "Noah preached faith, repentance and baptism “in the name of Jesus Christ.” God set His bow in the cloud as a token of His covenant.",
-   "story": {
-    "title": "Noah builds the ark and preaches",
-    "source": {
-     "ref": "Moses 8:19–30",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/8?lang=eng&id=p19-p30#p19"
-    }
+   "title": "Peace, Be Still",
+   "shadow": {
+    "title": "",
+    "text": "God remembered Noah in the ark and “made a wind to pass over the earth, and the waters assuaged.”",
+    "refs": [
+     {
+      "ref": "Genesis 8:1",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/8?lang=eng&id=p1-p1#p1"
+     },
+     {
+      "ref": "Moses 8:19–24",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/8?lang=eng&id=p19-p24#p19"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Moses 8:24",
-    "Genesis 9:13, 16"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "In a storm on the Sea of Galilee, Jesus “rebuked the wind, and said unto the sea, Peace, be still.”",
+    "refs": [
+     {
+      "ref": "Mark 4:35–41",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/4?lang=eng&id=p35-p41#p35"
+     }
+    ]
+   },
+   "link": {
+    "text": "The disciples asked, “What manner of man is this, that even the wind and the sea obey him?” He is the same Lord who calmed the Flood.",
+    "sources": [
+     {
+      "ref": "Mark 4:41",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/4?lang=eng&id=p41-p41#p41"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Moses 8:19–30",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/8?lang=eng&id=p19-p30#p19"
-    },
-    {
-     "ref": "Genesis 9:8–17",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/9?lang=eng&id=p8-p17#p8"
+     "chapter": 20,
+     "title": "“Peace, Be Still”",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-20?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "In a storm on the Sea of Galilee, Jesus “rebuked the wind, and said unto the sea, Peace, be still.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Genesis 6–11; Moses 8",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/07?lang=eng"
+    }
+   ],
+   "day": 8,
    "date": "Dec 8",
    "tense": "did",
    "image": {
     "src": "img/day08.jpg",
     "thumb": "img/day08-sm.jpg",
     "w": 1200,
-    "h": 858,
-    "title": "Building the Ark",
-    "artist": "Harry Anderson",
-    "page": "https://www.churchofjesuschrist.org/media/image/noah-building-ark-8742114?lang=eng",
+    "h": 891,
+    "title": "Noah and the Ark with Animals",
+    "artist": "Clark Kelley Price",
+    "page": "https://www.churchofjesuschrist.org/media/image/noah-and-animals-ce9b865?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day08-f.jpg",
+    "thumb": "img/day08-f-sm.jpg",
+    "w": 1200,
+    "h": 1804,
+    "title": "Stilling the Storm",
+    "artist": "Ted Henninger",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-calms-the-storm-5c4cb06?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 9,
    "era": "jaredite",
    "status": "outline",
-   "title": "The Brother of Jared Sees the Lord",
-   "summary": "Long before Bethlehem, the premortal Christ showed Himself: “Behold, I am Jesus Christ.”",
-   "story": {
-    "title": "The stones and the finger of the Lord",
-    "source": {
-     "ref": "Ether 3:1–16",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=eng&id=p1-p16#p1"
-    }
+   "title": "Exceeding Faith",
+   "shadow": {
+    "title": "",
+    "text": "The Lord told the brother of Jared, “Never has man come before me with such exceeding faith as thou hast.”",
+    "refs": [
+     {
+      "ref": "Ether 3:6–16",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=eng&id=p6-p16#p6"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Ether 3:14",
-    "Ether 3:16"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Jesus marveled at a Roman centurion: “I have not found so great faith, no, not in Israel.” He healed a palsied man when He “saw their faith.”",
+    "refs": [
+     {
+      "ref": "Matthew 8:5–13",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/8?lang=eng&id=p5-p13#p5"
+     },
+     {
+      "ref": "Mark 2:1–12",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/2?lang=eng&id=p1-p12#p1"
+     }
+    ]
+   },
+   "link": {
+    "text": "The Lord who rewarded the brother of Jared’s faith was still looking for faith, and finding it in unexpected people.",
+    "sources": [
+     {
+      "ref": "Ether 3:9",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=eng&id=p9-p9#p9"
+     },
+     {
+      "ref": "Matthew 8:10",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/8?lang=eng&id=p10-p10#p10"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Ether 3:1–16",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=eng&id=p1-p16#p1"
+     "chapter": 14,
+     "title": "Continuation of Our Lord’s Ministry in Galilee",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-14?lang=eng"
+    },
+    {
+     "chapter": 15,
+     "title": "Lord of the Sabbath",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-15?lang=eng"
+    },
+    {
+     "chapter": 18,
+     "title": "As One Having Authority",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-18?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 2,
-    "title": "Preexistence and Foreordination of the Christ",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-2?lang=eng"
-   },
+   "summary": "Jesus marveled at a Roman centurion: “I have not found so great faith, no, not in Israel.” He healed a palsied man when He “saw their faith.”",
+   "day": 9,
    "date": "Dec 9",
    "tense": "did",
    "image": {
@@ -521,36 +881,74 @@
     "artist": "",
     "page": "https://www.churchofjesuschrist.org/media/image/brother-of-jared-seeing-finger-of-lord-7971980?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day09-f.jpg",
+    "thumb": "img/day09-f-sm.jpg",
+    "w": 1200,
+    "h": 800,
+    "title": "Christ Healing a Man with Palsy",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-miracle-healing-5afd270?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 10,
    "era": "abraham",
    "status": "outline",
-   "title": "God Will Provide Himself a Lamb",
-   "summary": "Abraham’s willingness to offer Isaac was “a similitude of God and his Only Begotten Son.”",
-   "story": {
-    "title": "Abraham and Isaac on the mountain",
-    "source": {
-     "ref": "Genesis 22:1–14",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng&id=p1-p14#p1"
-    }
+   "title": "God Will Provide a Lamb",
+   "shadow": {
+    "title": "",
+    "text": "Abraham was asked to offer his son Isaac, “a similitude of God and his Only Begotten Son.” He said, “God will provide himself a lamb.”",
+    "refs": [
+     {
+      "ref": "Genesis 22:1–14",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng&id=p1-p14#p1"
+     },
+     {
+      "ref": "Jacob 4:5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p5-p5#p5"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Genesis 22:8",
-    "Jacob 4:5"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "In the temple Jesus said, “Your father Abraham rejoiced to see my day … Before Abraham was, I am.”",
+    "refs": [
+     {
+      "ref": "John 8:56–58",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/8?lang=eng&id=p56-p58#p56"
+     }
+    ]
+   },
+   "link": {
+    "text": "Abraham looked forward to the Son of God. The Son of God, who existed before Abraham, stood in the temple and told them so.",
+    "sources": [
+     {
+      "ref": "Jacob 4:5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p5-p5#p5"
+     },
+     {
+      "ref": "John 8:56",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/8?lang=eng&id=p56-p56#p56"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Genesis 22:1–14",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng&id=p1-p14#p1"
-    },
-    {
-     "ref": "Jacob 4:5",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p5-p5#p5"
+     "chapter": 25,
+     "title": "Jesus Again in Jerusalem",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-25?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "In the temple Jesus said, “Your father Abraham rejoiced to see my day … Before Abraham was, I am.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Genesis 18–23",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/09?lang=eng"
+    }
+   ],
+   "day": 10,
    "date": "Dec 10",
    "tense": "did",
    "image": {
@@ -562,36 +960,74 @@
     "artist": "",
     "page": "https://www.churchofjesuschrist.org/media/image/abraham-and-isaac-ccabdc3?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day10-f.jpg",
+    "thumb": "img/day10-f-sm.jpg",
+    "w": 1200,
+    "h": 652,
+    "title": "Christ in the Temple",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-christ-chief-priests-a546c71?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 11,
    "era": "abraham",
    "status": "outline",
-   "title": "The Rejected One Who Saves",
-   "summary": "Joseph was sold by his brothers and later saved their lives, a pattern of the Savior.",
-   "story": {
-    "title": "Joseph forgives his brothers",
-    "source": {
-     "ref": "Genesis 45:1–15",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng&id=p1-p15#p1"
-    }
+   "title": "Rejected by His Own",
+   "shadow": {
+    "title": "",
+    "text": "Joseph’s brothers hated him and sold him into Egypt, but God sent him there “to save your lives by a great deliverance.”",
+    "refs": [
+     {
+      "ref": "Genesis 37:3–4, 26–28",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng&id=p3-p28#p3"
+     },
+     {
+      "ref": "Genesis 45:4–8",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng&id=p4-p8#p4"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Genesis 45:5, 7",
-    "Genesis 50:20"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "In Nazareth, Jesus read Isaiah’s words about the Anointed One and said, “This day is this scripture fulfilled in your ears.” His own town rejected Him.",
+    "refs": [
+     {
+      "ref": "Luke 4:16–30",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=eng&id=p16-p30#p16"
+     }
+    ]
+   },
+   "link": {
+    "text": "Come, Follow Me pairs these exact passages: “In many ways, Joseph was like Jesus Christ.”",
+    "sources": [
+     {
+      "ref": "Genesis 45:5–7",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng&id=p5-p7#p5"
+     },
+     {
+      "ref": "Luke 4:18",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=eng&id=p18-p18#p18"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Genesis 45:1–15",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng&id=p1-p15#p1"
-    },
-    {
-     "ref": "Genesis 50:15–21",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=eng&id=p15-p21#p15"
+     "chapter": 13,
+     "title": "Honored by Strangers, Rejected by His Own",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-13?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "In Nazareth, Jesus read Isaiah’s words about the Anointed One and said, “This day is this scripture fulfilled in your ears.” His own town rejected Him.",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Genesis 42–50",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/12?lang=eng"
+    }
+   ],
+   "day": 11,
    "date": "Dec 11",
    "tense": "did",
    "image": {
@@ -603,41 +1039,89 @@
     "artist": "Ted Henninger",
     "page": "https://www.churchofjesuschrist.org/media/image/joseph-greets-brothers-in-egypt-078d2d9?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day11-f.jpg",
+    "thumb": "img/day11-f-sm.jpg",
+    "w": 1200,
+    "h": 723,
+    "title": "Life of Jesus Christ: Jesus Declares He is the Messiah",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-fulfillment-isaiahs-prophecy-245f0c7?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 12,
    "era": "moses",
    "status": "outline",
-   "title": "I Am, and the Passover Lamb",
-   "summary": "Jehovah spoke to Moses from the burning bush. The Passover lamb pointed to “Christ our passover.”",
-   "story": {
-    "title": "The first Passover",
-    "source": {
-     "ref": "Exodus 12:1–13",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=eng&id=p1-p13#p1"
-    }
+   "title": "The Lamb Without Blemish",
+   "shadow": {
+    "title": "",
+    "text": "At the first Passover, each family sacrificed a lamb “without blemish” and put its blood on the doorposts so death would pass over them.",
+    "refs": [
+     {
+      "ref": "Exodus 12:1–13",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=eng&id=p1-p13#p1"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Exodus 3:14",
-    "John 8:58",
-    "1 Corinthians 5:7"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "At the Passover meal before His death, Jesus gave the sacrament: “This is my body … this is my blood.”",
+    "refs": [
+     {
+      "ref": "Matthew 26:17–30",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=eng&id=p17-p30#p17"
+     }
+    ]
+   },
+   "link": {
+    "text": "Paul wrote, “Christ our passover is sacrificed for us.” The Guide to the Scriptures lists the Passover lamb as a type of Christ.",
+    "sources": [
+     {
+      "ref": "Exodus 12:5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=eng&id=p5-p5#p5"
+     },
+     {
+      "ref": "1 Corinthians 5:7",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/5?lang=eng&id=p7-p7#p7"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Exodus 3:1–14",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/3?lang=eng&id=p1-p14#p1"
+     "chapter": 29,
+     "title": "On to Jerusalem",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-29?lang=eng"
     },
     {
-     "ref": "Exodus 12:1–13",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=eng&id=p1-p13#p1"
+     "chapter": 30,
+     "title": "Jesus Returns to the Temple Daily",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-30?lang=eng"
+    },
+    {
+     "chapter": 31,
+     "title": "The Close of Our Lord’s Public Ministry",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-31?lang=eng"
+    },
+    {
+     "chapter": 33,
+     "title": "The Last Supper and the Betrayal",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-33?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 4,
-    "title": "The Antemortal Godship of Christ",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-4?lang=eng"
-   },
+   "summary": "At the Passover meal before His death, Jesus gave the sacrament: “This is my body … this is my blood.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Exodus 7–13",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/15?lang=eng"
+    },
+    {
+     "ref": "Guide to the Scriptures, “Jesus Christ: Types or symbols of Christ”",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=eng"
+    }
+   ],
+   "day": 12,
    "date": "Dec 12",
    "tense": "did",
    "image": {
@@ -649,81 +1133,181 @@
     "artist": "Jerry Thompson",
     "page": "https://www.churchofjesuschrist.org/media/image/moses-burning-bush-f68211f?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day12-f.jpg",
+    "thumb": "img/day12-f-sm.jpg",
+    "w": 1200,
+    "h": 1874,
+    "title": "Life of Jesus Christ: The Last Supper",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/pictures-of-jesus-last-supper-0a42ce3?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 13,
    "era": "moses",
    "status": "outline",
-   "title": "Look and Live",
-   "summary": "Those who looked at the brass serpent lived. Those who look to Christ with faith can live forever.",
-   "story": {
-    "title": "The brass serpent",
-    "source": {
-     "ref": "Numbers 21:4–9",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng&id=p4-p9#p4"
-    }
+   "title": "Bread from Heaven",
+   "shadow": {
+    "title": "",
+    "text": "In the wilderness God fed Israel with manna and gave them water from a rock.",
+    "refs": [
+     {
+      "ref": "Exodus 16:14–15",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/16?lang=eng&id=p14-p15#p14"
+     },
+     {
+      "ref": "Exodus 17:6",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/17?lang=eng&id=p6-p6#p6"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Helaman 8:14–15",
-    "John 3:14–15"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Jesus fed five thousand and taught, “I am the bread of life.” To a Samaritan woman He offered “living water.”",
+    "refs": [
+     {
+      "ref": "John 6:31–35",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=eng&id=p31-p35#p31"
+     },
+     {
+      "ref": "John 4:6–14",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=eng&id=p6-p14#p6"
+     }
+    ]
+   },
+   "link": {
+    "text": "Jesus Himself made the link: “Moses gave you not that bread from heaven; but my Father giveth you the true bread from heaven.”",
+    "sources": [
+     {
+      "ref": "John 6:32",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=eng&id=p32-p32#p32"
+     },
+     {
+      "ref": "John 4:14",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=eng&id=p14-p14#p14"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Numbers 21:4–9",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng&id=p4-p9#p4"
+     "chapter": 13,
+     "title": "Honored by Strangers, Rejected by His Own",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-13?lang=eng"
     },
     {
-     "ref": "Helaman 8:13–15",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/8?lang=eng&id=p13-p15#p13"
+     "chapter": 21,
+     "title": "The Apostolic Mission, and Events Related Thereto",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-21?lang=eng"
+    },
+    {
+     "chapter": 22,
+     "title": "A Period of Darkening Opposition",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-22?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "Jesus fed five thousand and taught, “I am the bread of life.” To a Samaritan woman He offered “living water.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Exodus 14–18",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/16?lang=eng"
+    },
+    {
+     "ref": "Guide to the Scriptures, “Jesus Christ: Types or symbols of Christ”",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=eng"
+    }
+   ],
+   "day": 13,
    "date": "Dec 13",
    "tense": "did",
    "image": {
     "src": "img/day13.jpg",
     "thumb": "img/day13-sm.jpg",
     "w": 1200,
-    "h": 1803,
-    "title": "Moses and the Brass Serpent",
+    "h": 1118,
+    "title": "Moses Parting the Red Sea",
+    "artist": "Robert T. Barrett",
+    "page": "https://www.churchofjesuschrist.org/media/image/moses-parting-red-sea-barrett-5e9264f?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day13-f.jpg",
+    "thumb": "img/day13-f-sm.jpg",
+    "w": 1200,
+    "h": 800,
+    "title": "Life of Jesus Christ: Miracles - The Feeding of the 5,000",
     "artist": "",
-    "page": "https://www.churchofjesuschrist.org/media/image/moses-brass-serpent-e4d489d?lang=eng",
+    "page": "https://www.churchofjesuschrist.org/media/image/miracles-of-jesus-feeding-5000-fish-23c7359?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 14,
    "era": "moses",
    "status": "outline",
-   "title": "Every Whit Pointing to Him",
-   "summary": "The law of Moses was a teacher. Every part of it pointed to “that great and last sacrifice.”",
-   "story": {
-    "title": "Nephi: “We talk of Christ”",
-    "source": {
-     "ref": "2 Nephi 25:23–26",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/25?lang=eng&id=p23-p26#p23"
-    }
+   "title": "I Am He That Gave the Law",
+   "shadow": {
+    "title": "",
+    "text": "On Mount Sinai, Jehovah gave Israel the law.",
+    "refs": [
+     {
+      "ref": "Exodus 19:16–20",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=eng&id=p16-p20#p16"
+     },
+     {
+      "ref": "Exodus 20:1–17",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20?lang=eng&id=p1-p17#p1"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Alma 34:14",
-    "2 Nephi 25:26"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "On a mountain in Galilee, Jesus taught a higher law: “Ye have heard … but I say unto you.” He called and ordained Twelve Apostles.",
+    "refs": [
+     {
+      "ref": "Matthew 5:17–48",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=eng&id=p17-p48#p17"
+     }
+    ]
+   },
+   "link": {
+    "text": "To the Nephites He said plainly, “I am he that gave the law … I have come to fulfil the law.”",
+    "sources": [
+     {
+      "ref": "3 Nephi 15:5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/15?lang=eng&id=p5-p5#p5"
+     },
+     {
+      "ref": "Matthew 5:17",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=eng&id=p17-p17#p17"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "2 Nephi 25:23–29",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/25?lang=eng&id=p23-p29#p23"
+     "chapter": 16,
+     "title": "The Chosen Twelve",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-16?lang=eng"
     },
     {
-     "ref": "Alma 34:9–16",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/34?lang=eng&id=p9-p16#p9"
+     "chapter": 17,
+     "title": "The Sermon on the Mount",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-17?lang=eng"
+    },
+    {
+     "chapter": 19,
+     "title": "“He Spake Many Things unto Them in Parables”",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-19?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 5,
-    "title": "Earthly Advent of the Christ Predicted",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-5?lang=eng"
-   },
+   "summary": "On a mountain in Galilee, Jesus taught a higher law: “Ye have heard … but I say unto you.” He called and ordained Twelve Apostles.",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Exodus 19–20",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/17?lang=eng"
+    }
+   ],
+   "day": 14,
    "date": "Dec 14",
    "tense": "did",
    "image": {
@@ -735,282 +1319,450 @@
     "artist": "Jerry Harston",
     "page": "https://www.churchofjesuschrist.org/media/image/moses-ten-commandments-1717b4a?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day14-f.jpg",
+    "thumb": "img/day14-f-sm.jpg",
+    "w": 1200,
+    "h": 712,
+    "title": "Sermon on the Mount",
+    "artist": "Harry Anderson",
+    "page": "https://www.churchofjesuschrist.org/media/image/christ-teaching-the-people-31eb3e7?lang=eng",
+    "ipCode": "CODE_0"
    }
   },
   {
-   "day": 15,
    "era": "moses",
    "status": "outline",
-   "title": "His Name Shall Be Called Wonderful",
-   "summary": "Isaiah saw the child who would be born and the Savior who would bear our griefs.",
-   "story": {
-    "title": "Isaiah’s witness of the Messiah",
-    "source": {
-     "ref": "Isaiah 53:1–12",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/53?lang=eng&id=p1-p12#p1"
-    }
+   "title": "Look and Live",
+   "shadow": {
+    "title": "",
+    "text": "Moses lifted up a brass serpent, and everyone who looked at it lived.",
+    "refs": [
+     {
+      "ref": "Numbers 21:4–9",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=eng&id=p4-p9#p4"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Isaiah 9:6",
-    "Isaiah 53:4–5"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Jesus was lifted up on the cross: “And I, if I be lifted up from the earth, will draw all men unto me.”",
+    "refs": [
+     {
+      "ref": "John 19:16–30",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=eng&id=p16-p30#p16"
+     },
+     {
+      "ref": "John 12:32",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=eng&id=p32-p32#p32"
+     }
+    ]
+   },
+   "link": {
+    "text": "Jesus explained it Himself: “As Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up.”",
+    "sources": [
+     {
+      "ref": "John 3:14–15",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/3?lang=eng&id=p14-p15#p14"
+     },
+     {
+      "ref": "Helaman 8:14–15",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/8?lang=eng&id=p14-p15#p14"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Isaiah 9:6–7",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/9?lang=eng&id=p6-p7#p6"
+     "chapter": 34,
+     "title": "The Trial and Condemnation",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-34?lang=eng"
     },
     {
-     "ref": "Isaiah 53:1–12",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/53?lang=eng&id=p1-p12#p1"
+     "chapter": 35,
+     "title": "Death and Burial",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-35?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 5,
-    "title": "Earthly Advent of the Christ Predicted",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-5?lang=eng"
-   },
+   "summary": "Jesus was lifted up on the cross: “And I, if I be lifted up from the earth, will draw all men unto me.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Numbers 11–14; 20–24",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/19?lang=eng"
+    },
+    {
+     "ref": "Guide to the Scriptures, “Jesus Christ: Types or symbols of Christ”",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=eng"
+    }
+   ],
+   "day": 15,
    "date": "Dec 15",
    "tense": "did",
    "image": {
     "src": "img/day15.jpg",
     "thumb": "img/day15-sm.jpg",
     "w": 1200,
-    "h": 787,
-    "title": "Isaiah Writes of Christ’s Birth",
-    "artist": "Harry Anderson",
-    "page": "https://www.churchofjesuschrist.org/media/image/prophet-isaiah-foretells-christs-birth-75578c1?lang=eng",
+    "h": 1803,
+    "title": "Moses and the Brass Serpent",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/moses-brass-serpent-e4d489d?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day15-f.jpg",
+    "thumb": "img/day15-f-sm.jpg",
+    "w": 1200,
+    "h": 800,
+    "title": "Life of Jesus Christ: Crucifixion",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/soldier-pierces-jesus-1ba69d5?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 16,
-   "era": "nephite",
+   "era": "israel",
    "status": "outline",
-   "title": "The Condescension of God",
-   "summary": "Nephi saw Mary in Nazareth holding “the Lamb of God,” and learned the meaning of the tree: the love of God.",
-   "story": {
-    "title": "Nephi’s vision",
-    "source": {
-     "ref": "1 Nephi 11:13–22",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11?lang=eng&id=p13-p22#p13"
-    }
+   "title": "The Good Shepherd",
+   "shadow": {
+    "title": "",
+    "text": "David kept his father’s sheep and rescued a lamb from a lion and a bear. He wrote, “The Lord is my shepherd.”",
+    "refs": [
+     {
+      "ref": "1 Samuel 17:34–35",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=eng&id=p34-p35#p34"
+     },
+     {
+      "ref": "Psalms 23:1–6",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/23?lang=eng&id=p1-p6#p1"
+     }
+    ]
    },
-   "quoteRefs": [
-    "1 Nephi 11:16–17",
-    "1 Nephi 11:21–22"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Jesus said, “I am the good shepherd: the good shepherd giveth his life for the sheep,” and told of the shepherd who leaves the ninety and nine to find one.",
+    "refs": [
+     {
+      "ref": "John 10:1–18",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/10?lang=eng&id=p1-p18#p1"
+     },
+     {
+      "ref": "Luke 15:3–7",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/15?lang=eng&id=p3-p7#p3"
+     }
+    ]
+   },
+   "link": {
+    "text": "The Lord David called his shepherd is the Good Shepherd who came to find every lost sheep.",
+    "sources": [
+     {
+      "ref": "Psalms 23:1",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/23?lang=eng&id=p1-p1#p1"
+     },
+     {
+      "ref": "John 10:11",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/10?lang=eng&id=p11-p11#p11"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "1 Nephi 11:1–33",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11?lang=eng&id=p1-p33#p1"
+     "chapter": 24,
+     "title": "From Sunshine to Shadow",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-24?lang=eng"
+    },
+    {
+     "chapter": 25,
+     "title": "Jesus Again in Jerusalem",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-25?lang=eng"
+    },
+    {
+     "chapter": 26,
+     "title": "Our Lord’s Ministry in Perea and Judea",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-26?lang=eng"
+    },
+    {
+     "chapter": 27,
+     "title": "Continuation of the Perean and Judean Ministry",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-27?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "Jesus said, “I am the good shepherd: the good shepherd giveth his life for the sheep,” and told of the shepherd who leaves the ninety and nine to find one.",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Psalms: “The Lord Is My Shepherd”",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/34?lang=eng"
+    }
+   ],
+   "day": 16,
    "date": "Dec 16",
    "tense": "did",
    "image": {
     "src": "img/day16.jpg",
     "thumb": "img/day16-sm.jpg",
     "w": 1200,
-    "h": 898,
-    "title": "Tree of Life and Rod of Iron",
+    "h": 1486,
+    "title": "David Slays Goliath",
+    "artist": "Ted Henninger",
+    "page": "https://www.churchofjesuschrist.org/media/image/david-goliath-91a9614?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day16-f.jpg",
+    "thumb": "img/day16-f-sm.jpg",
+    "w": 1200,
+    "h": 658,
+    "title": "Jesus Declares That He Is the Good Shepherd",
     "artist": "",
-    "page": "https://www.churchofjesuschrist.org/media/image/lehi-dream-2ab69d3?lang=eng",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-christ-good-shepherd-612c2b5?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 17,
-   "era": "nephite",
+   "era": "israel",
    "status": "outline",
-   "title": "God Himself Shall Come Down",
-   "summary": "Abinadi gave his life testifying that God Himself would come and redeem His people.",
-   "story": {
-    "title": "Abinadi before King Noah",
-    "source": {
-     "ref": "Mosiah 15:1–12",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/15?lang=eng&id=p1-p12#p1"
-    }
+   "title": "Greater Than Elijah",
+   "shadow": {
+    "title": "",
+    "text": "Elijah raised a widow’s son from the dead and was later taken up into heaven.",
+    "refs": [
+     {
+      "ref": "1 Kings 17:17–24",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=eng&id=p17-p24#p17"
+     },
+     {
+      "ref": "2 Kings 2:11",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=eng&id=p11-p11#p11"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Mosiah 15:1",
-    "Mosiah 16:8"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Jesus raised a widow’s only son at Nain. On a high mountain He was transfigured, and Moses and Elijah appeared with Him.",
+    "refs": [
+     {
+      "ref": "Luke 7:11–16",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=eng&id=p11-p16#p11"
+     },
+     {
+      "ref": "Matthew 17:1–5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/17?lang=eng&id=p1-p5#p1"
+     }
+    ]
+   },
+   "link": {
+    "text": "Jesus Himself spoke of Elijah and the widow (Luke 4:25–26). On the mount, the Father said, “This is my beloved Son … hear ye him.”",
+    "sources": [
+     {
+      "ref": "Luke 4:25–26",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=eng&id=p25-p26#p25"
+     },
+     {
+      "ref": "Matthew 17:5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/17?lang=eng&id=p5-p5#p5"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Mosiah 15:1–12",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/15?lang=eng&id=p1-p12#p1"
+     "chapter": 18,
+     "title": "As One Having Authority",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-18?lang=eng"
     },
     {
-     "ref": "Mosiah 16:6–9",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/16?lang=eng&id=p6-p9#p6"
+     "chapter": 23,
+     "title": "The Transfiguration",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-23?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "Jesus raised a widow’s only son at Nain. On a high mountain He was transfigured, and Moses and Elijah appeared with Him.",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: 1 Kings 17–22",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27?lang=eng"
+    }
+   ],
+   "day": 17,
    "date": "Dec 17",
    "tense": "did",
    "image": {
     "src": "img/day17.jpg",
     "thumb": "img/day17-sm.jpg",
     "w": 1200,
-    "h": 844,
-    "title": "Abinadi before King Noah",
+    "h": 874,
+    "title": "Elijah Contends against the Priests of Baal",
+    "artist": "Jerry Harston",
+    "page": "https://www.churchofjesuschrist.org/media/image/elijah-priests-baal-16ff567?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day17-f.jpg",
+    "thumb": "img/day17-f-sm.jpg",
+    "w": 1200,
+    "h": 799,
+    "title": "Life of Jesus Christ: Miracles - Dead Raised",
     "artist": "",
-    "page": "https://www.churchofjesuschrist.org/media/image/abinadi-before-king-noah-bc303dd?lang=eng",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-restores-life-6686b96?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 18,
-   "era": "nephite",
+   "era": "israel",
    "status": "outline",
-   "title": "His Name Shall Be Jesus Christ",
-   "summary": "An angel told King Benjamin the Savior’s name and His mother’s name, more than a century before His birth.",
-   "story": {
-    "title": "King Benjamin’s tower",
-    "source": {
-     "ref": "Mosiah 3:1–11",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=eng&id=p1-p11#p1"
-    }
+   "title": "He Hath Borne Our Griefs",
+   "shadow": {
+    "title": "",
+    "text": "Isaiah saw that the Messiah would be “wounded for our transgressions” and that “with his stripes we are healed.”",
+    "refs": [
+     {
+      "ref": "Isaiah 53:1–12",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/53?lang=eng&id=p1-p12#p1"
+     },
+     {
+      "ref": "Mosiah 14:4–5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/14?lang=eng&id=p4-p5#p4"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Mosiah 3:5, 8",
-    "Mosiah 3:17"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "In Gethsemane, “being in an agony he prayed more earnestly: and his sweat was as it were great drops of blood.”",
+    "refs": [
+     {
+      "ref": "Luke 22:39–46",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=eng&id=p39-p46#p39"
+     },
+     {
+      "ref": "D&C 19:16–19",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=eng&id=p16-p19#p16"
+     }
+    ]
+   },
+   "link": {
+    "text": "King Benjamin also prophesied that “blood cometh from every pore”; the Savior confirmed it in modern revelation.",
+    "sources": [
+     {
+      "ref": "Mosiah 3:7",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=eng&id=p7-p7#p7"
+     },
+     {
+      "ref": "D&C 19:18",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=eng&id=p18-p18#p18"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Mosiah 3:1–17",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=eng&id=p1-p17#p1"
+     "chapter": 33,
+     "title": "The Last Supper and the Betrayal",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-33?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "In Gethsemane, “being in an agony he prayed more earnestly: and his sweat was as it were great drops of blood.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Isaiah 50–57",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/41?lang=eng"
+    }
+   ],
+   "day": 18,
    "date": "Dec 18",
    "tense": "did",
    "image": {
     "src": "img/day18.jpg",
     "thumb": "img/day18-sm.jpg",
     "w": 1200,
-    "h": 1537,
-    "title": "King Benjamin Confers the Kingdom on Mosiah",
-    "artist": "Robert T. Barrett",
-    "page": "https://www.churchofjesuschrist.org/media/image/king-benjamin-confers-kingdom-38ff613?lang=eng",
+    "h": 787,
+    "title": "Isaiah Writes of Christ’s Birth",
+    "artist": "Harry Anderson",
+    "page": "https://www.churchofjesuschrist.org/media/image/prophet-isaiah-foretells-christs-birth-75578c1?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day18-f.jpg",
+    "thumb": "img/day18-f-sm.jpg",
+    "w": 1200,
+    "h": 1319,
+    "title": "Jesus Praying in Gethsemane",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/jesus-praying-in-gethsemane-e32f582?lang=eng",
     "ipCode": "CODE_0"
    }
   },
   {
-   "day": 19,
-   "era": "nephite",
+   "era": "foretold",
    "status": "outline",
-   "title": "Samuel on the Wall",
-   "summary": "Samuel foretold a day, a night and a day with no darkness, and a new star.",
-   "story": {
-    "title": "Samuel the Lamanite",
-    "source": {
-     "ref": "Helaman 14:1–8",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/14?lang=eng&id=p1-p8#p1"
-    }
+   "title": "Knowest Thou the Condescension of God?",
+   "shadow": {
+    "title": "",
+    "text": "Six hundred years before His birth, Nephi saw a virgin in Nazareth holding a child: “Behold the Lamb of God.” Isaiah had foretold that “a virgin shall conceive.”",
+    "refs": [
+     {
+      "ref": "1 Nephi 11:13–22",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11?lang=eng&id=p13-p22#p13"
+     },
+     {
+      "ref": "Isaiah 7:14",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/7?lang=eng&id=p14-p14#p14"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Helaman 14:2–5"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Gabriel came to Mary in Nazareth: “Thou shalt conceive in thy womb, and bring forth a son, and shalt call his name Jesus.”",
+    "refs": [
+     {
+      "ref": "Luke 1:26–38",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p26-p38#p26"
+     }
+    ]
+   },
+   "link": {
+    "text": "Nephi saw the very town and the very young woman Gabriel would visit.",
+    "sources": [
+     {
+      "ref": "1 Nephi 11:13",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11?lang=eng&id=p13-p13#p13"
+     },
+     {
+      "ref": "Luke 1:26–27",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p26-p27#p26"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Helaman 14:1–13",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/14?lang=eng&id=p1-p13#p1"
+     "chapter": 5,
+     "title": "Earthly Advent of the Christ Predicted",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-5?lang=eng"
+    },
+    {
+     "chapter": 6,
+     "title": "The Meridian of Time",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-6?lang=eng"
+    },
+    {
+     "chapter": 7,
+     "title": "Gabriel’s Annunciation of John and of Jesus",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-7?lang=eng"
     }
    ],
-   "jtc": null,
+   "summary": "Gabriel came to Mary in Nazareth: “Thou shalt conceive in thy womb, and bring forth a son, and shalt call his name Jesus.”",
+   "day": 19,
    "date": "Dec 19",
    "tense": "did",
    "image": {
     "src": "img/day19.jpg",
     "thumb": "img/day19-sm.jpg",
     "w": 1200,
-    "h": 1716,
-    "title": "Samuel the Lamanite on the Wall",
+    "h": 898,
+    "title": "Tree of Life and Rod of Iron",
     "artist": "",
-    "page": "https://www.churchofjesuschrist.org/media/image/samuel-the-lamanite-fd6fed4?lang=eng",
+    "page": "https://www.churchofjesuschrist.org/media/image/lehi-dream-2ab69d3?lang=eng",
     "ipCode": "CODE_0"
-   }
-  },
-  {
-   "day": 20,
-   "era": "meridian",
-   "status": "outline",
-   "title": "A Voice to Prepare the Way",
-   "summary": "Gabriel told Zacharias that his son John would “go before the face of the Lord to prepare his ways.”",
-   "story": {
-    "title": "Zacharias in the temple",
-    "source": {
-     "ref": "Luke 1:5–25",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p5-p25#p5"
-    }
    },
-   "quoteRefs": [
-    "Luke 1:13",
-    "Luke 1:76"
-   ],
-   "read": [
-    {
-     "ref": "Luke 1:5–25",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p5-p25#p5"
-    },
-    {
-     "ref": "Luke 1:57–80",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p57-p80#p57"
-    }
-   ],
-   "jtc": {
-    "chapter": 7,
-    "title": "Gabriel’s Annunciation of John and of Jesus",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-7?lang=eng"
-   },
-   "date": "Dec 20",
-   "tense": "did",
-   "image": {
-    "src": "img/day20.jpg",
-    "thumb": "img/day20-sm.jpg",
-    "w": 1200,
-    "h": 660,
-    "title": "A Crowd Gathers as John the Baptist Is Named",
-    "artist": "",
-    "page": "https://www.churchofjesuschrist.org/media/image/john-baptist-named-8c96455?lang=eng",
-    "ipCode": "CODE_0"
-   }
-  },
-  {
-   "day": 21,
-   "era": "meridian",
-   "status": "outline",
-   "title": "Be It unto Me",
-   "summary": "Mary, a young woman in Nazareth, answered God’s call with trust: “Be it unto me according to thy word.”",
-   "story": {
-    "title": "The Annunciation",
-    "source": {
-     "ref": "Luke 1:26–38",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p26-p38#p26"
-    }
-   },
-   "quoteRefs": [
-    "Luke 1:37–38",
-    "Alma 7:10"
-   ],
-   "read": [
-    {
-     "ref": "Luke 1:26–56",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p26-p56#p26"
-    }
-   ],
-   "jtc": {
-    "chapter": 7,
-    "title": "Gabriel’s Annunciation of John and of Jesus",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-7?lang=eng"
-   },
-   "date": "Dec 21",
-   "tense": "did",
-   "image": {
-    "src": "img/day21.jpg",
-    "thumb": "img/day21-sm.jpg",
+   "imageFulfillment": {
+    "src": "img/day19-f.jpg",
+    "thumb": "img/day19-f-sm.jpg",
     "w": 1200,
     "h": 767,
     "title": "The Annunciation: The Angel Gabriel Appears to Mary",
@@ -1020,38 +1772,145 @@
    }
   },
   {
-   "day": 22,
-   "era": "meridian",
+   "era": "foretold",
    "status": "outline",
-   "title": "Joseph’s Quiet Faith",
-   "summary": "Joseph trusted an angel’s message and protected Mary and the child: “Thou shalt call his name Jesus.”",
-   "story": {
-    "title": "Joseph’s dream",
-    "source": {
-     "ref": "Matthew 1:18–25",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng&id=p18-p25#p18"
-    }
+   "title": "Behold, I Send My Messenger",
+   "shadow": {
+    "title": "",
+    "text": "Malachi prophesied, “Behold, I will send my messenger, and he shall prepare the way before me.”",
+    "refs": [
+     {
+      "ref": "Malachi 3:1",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/mal/3?lang=eng&id=p1-p1#p1"
+     }
+    ]
    },
-   "quoteRefs": [
-    "Matthew 1:21",
-    "Matthew 1:24"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Zacharias and Elisabeth had a son. Zacharias wrote, “His name is John,” and prophesied that the child would “go before the face of the Lord to prepare his ways.”",
+    "refs": [
+     {
+      "ref": "Luke 1:57–80",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=eng&id=p57-p80#p57"
+     }
+    ]
+   },
+   "link": {
+    "text": "Jesus later said of John: “This is he, of whom it is written, Behold, I send my messenger.”",
+    "sources": [
+     {
+      "ref": "Malachi 3:1",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/mal/3?lang=eng&id=p1-p1#p1"
+     },
+     {
+      "ref": "Matthew 11:10",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=eng&id=p10-p10#p10"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Matthew 1:18–25",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng&id=p18-p25#p18"
+     "chapter": 7,
+     "title": "Gabriel’s Annunciation of John and of Jesus",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-7?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 7,
-    "title": "Gabriel’s Annunciation of John and of Jesus",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-7?lang=eng"
-   },
-   "date": "Dec 22",
+   "summary": "Zacharias and Elisabeth had a son. Zacharias wrote, “His name is John,” and prophesied that the child would “go before the face of the Lord to prepare his ways.”",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Malachi",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng"
+    }
+   ],
+   "day": 20,
+   "date": "Dec 20",
    "tense": "did",
    "image": {
-    "src": "img/day22.jpg",
-    "thumb": "img/day22-sm.jpg",
+    "src": "img/day20.jpg",
+    "thumb": "img/day20-sm.jpg",
+    "w": 1200,
+    "h": 1205,
+    "title": "Prophecy of Christ",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/prophet-sees-mary-jesus-50ec3f9?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day20-f.jpg",
+    "thumb": "img/day20-f-sm.jpg",
+    "w": 1200,
+    "h": 660,
+    "title": "A Crowd Gathers as John the Baptist Is Named",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/john-baptist-named-8c96455?lang=eng",
+    "ipCode": "CODE_0"
+   }
+  },
+  {
+   "era": "foretold",
+   "status": "outline",
+   "title": "God With Us",
+   "shadow": {
+    "title": "",
+    "text": "Abinadi testified that “God himself shall come down among the children of men.” An angel told King Benjamin, “His mother shall be called Mary.”",
+    "refs": [
+     {
+      "ref": "Mosiah 15:1–9",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/15?lang=eng&id=p1-p9#p1"
+     },
+     {
+      "ref": "Mosiah 3:5–8",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=eng&id=p5-p8#p5"
+     }
+    ]
+   },
+   "fulfillment": {
+    "title": "",
+    "text": "An angel told Joseph in a dream to take Mary as his wife: “They shall call his name Emmanuel, which being interpreted is, God with us.”",
+    "refs": [
+     {
+      "ref": "Matthew 1:18–25",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng&id=p18-p25#p18"
+     }
+    ]
+   },
+   "link": {
+    "text": "What Abinadi and King Benjamin prophesied, Matthew records as fulfilled: God Himself came to be “with us.”",
+    "sources": [
+     {
+      "ref": "Mosiah 15:1",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/15?lang=eng&id=p1-p1#p1"
+     },
+     {
+      "ref": "Matthew 1:23",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng&id=p23-p23#p23"
+     }
+    ]
+   },
+   "jtc": [
+    {
+     "chapter": 7,
+     "title": "Gabriel’s Annunciation of John and of Jesus",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-7?lang=eng"
+    }
+   ],
+   "summary": "An angel told Joseph in a dream to take Mary as his wife: “They shall call his name Emmanuel, which being interpreted is, God with us.”",
+   "day": 21,
+   "date": "Dec 21",
+   "tense": "did",
+   "image": {
+    "src": "img/day21.jpg",
+    "thumb": "img/day21-sm.jpg",
+    "w": 1200,
+    "h": 844,
+    "title": "Abinadi before King Noah",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/abinadi-before-king-noah-bc303dd?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day21-f.jpg",
+    "thumb": "img/day21-f-sm.jpg",
     "w": 1200,
     "h": 600,
     "title": "Joseph Learns of the Birth of Christ",
@@ -1061,42 +1920,70 @@
    }
   },
   {
-   "day": 23,
-   "era": "meridian",
+   "era": "foretold",
    "status": "outline",
-   "title": "On the Morrow Come I",
-   "summary": "Mary and Joseph traveled to Bethlehem. In the Americas, Nephi prayed all day, and the Lord answered.",
-   "story": {
-    "title": "The road to Bethlehem and Nephi’s prayer",
-    "source": {
-     "ref": "3 Nephi 1:4–14",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=eng&id=p4-p14#p4"
-    }
+   "title": "Five Years More",
+   "shadow": {
+    "title": "",
+    "text": "Samuel the Lamanite stood on the city wall and prophesied: “Five years more cometh, and behold, then cometh the Son of God,” with a day, a night and a day without darkness.",
+    "refs": [
+     {
+      "ref": "Helaman 14:1–8",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/14?lang=eng&id=p1-p8#p1"
+     }
+    ]
    },
-   "quoteRefs": [
-    "3 Nephi 1:13",
-    "Luke 2:4–5"
-   ],
-   "read": [
+   "fulfillment": {
+    "title": "",
+    "text": "Mary and Joseph traveled from Nazareth to Bethlehem, “the city of David,” as Micah had foretold.",
+    "refs": [
+     {
+      "ref": "Luke 2:1–5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p1-p5#p1"
+     },
+     {
+      "ref": "Micah 5:2",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/micah/5?lang=eng&id=p2-p2#p2"
+     }
+    ]
+   },
+   "link": {
+    "text": "On both sides of the world, the time was drawing near, just as the prophets said.",
+    "sources": [
+     {
+      "ref": "Helaman 14:2",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/14?lang=eng&id=p2-p2#p2"
+     },
+     {
+      "ref": "Luke 2:4",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p4-p4#p4"
+     }
+    ]
+   },
+   "jtc": [
     {
-     "ref": "Luke 2:1–5",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p1-p5#p1"
-    },
-    {
-     "ref": "3 Nephi 1:4–14",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=eng&id=p4-p14#p4"
+     "chapter": 8,
+     "title": "The Babe of Bethlehem",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-8?lang=eng"
     }
    ],
-   "jtc": {
-    "chapter": 8,
-    "title": "The Babe of Bethlehem",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-8?lang=eng"
-   },
-   "date": "Dec 23",
+   "summary": "Mary and Joseph traveled from Nazareth to Bethlehem, “the city of David,” as Micah had foretold.",
+   "day": 22,
+   "date": "Dec 22",
    "tense": "did",
    "image": {
-    "src": "img/day23.jpg",
-    "thumb": "img/day23-sm.jpg",
+    "src": "img/day22.jpg",
+    "thumb": "img/day22-sm.jpg",
+    "w": 1200,
+    "h": 1716,
+    "title": "Samuel the Lamanite on the Wall",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/samuel-the-lamanite-fd6fed4?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day22-f.jpg",
+    "thumb": "img/day22-f-sm.jpg",
     "w": 1200,
     "h": 800,
     "title": "Mary and Joseph Traveling to Bethlehem",
@@ -1106,8 +1993,110 @@
    }
   },
   {
+   "era": "foretold",
+   "status": "outline",
+   "title": "On the Morrow Come I",
+   "shadow": {
+    "title": "",
+    "text": "Unbelievers set a day to kill all who believed Samuel. Nephi prayed all day, and the Lord answered: “On the morrow come I into the world.”",
+    "refs": [
+     {
+      "ref": "3 Nephi 1:4–14",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=eng&id=p4-p14#p4"
+     }
+    ]
+   },
+   "fulfillment": {
+    "title": "",
+    "text": "In Bethlehem, “the days were accomplished that she should be delivered,” and there was no room for them in the inn.",
+    "refs": [
+     {
+      "ref": "Luke 2:6–7",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p6-p7#p6"
+     }
+    ]
+   },
+   "link": {
+    "text": "The night before His birth, He comforted a praying prophet in the Americas while His mother sought shelter in Bethlehem.",
+    "sources": [
+     {
+      "ref": "3 Nephi 1:13",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=eng&id=p13-p13#p13"
+     },
+     {
+      "ref": "Luke 2:6",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p6-p6#p6"
+     }
+    ]
+   },
+   "jtc": [
+    {
+     "chapter": 8,
+     "title": "The Babe of Bethlehem",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-8?lang=eng"
+    }
+   ],
+   "summary": "In Bethlehem, “the days were accomplished that she should be delivered,” and there was no room for them in the inn.",
+   "alsoSee": [
+    {
+     "ref": "Come, Follow Me 2026: Christmas",
+     "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52?lang=eng"
+    }
+   ],
+   "day": 23,
+   "date": "Dec 23",
+   "tense": "did",
+   "image": {
+    "src": "img/day23.jpg",
+    "thumb": "img/day23-sm.jpg",
+    "w": 1083,
+    "h": 815,
+    "title": "New Star",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/star-jesus-birth-c042e44?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "imageFulfillment": {
+    "src": "img/day23-f.jpg",
+    "thumb": "img/day23-f-sm.jpg",
+    "w": 988,
+    "h": 986,
+    "title": "Mary and Joseph in Bethlehem",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/mary-joseph-inn-bethlehem-7b74ba5?lang=eng",
+    "ipCode": "CODE_0"
+   }
+  },
+  {
+   "era": "meridian",
    "title": "Unto You Is Born a Saviour",
    "summary": "Tonight we remember the night the Firstborn Son of God in the spirit became the Only Begotten Son of God in the flesh. Jehovah, the Creator of the earth, was born in Bethlehem to Mary and laid in a manger, “because there was no room for them in the inn.” The God who had led Adam, Noah, Abraham and Moses came to live among us and to fulfil every promise He had made.",
+   "shadow": {
+    "title": "Every Prophecy Pointed Here",
+    "text": "For thousands of years, prophets looked forward to this night. Isaiah wrote, “For unto us a child is born.” Micah named Bethlehem. Nephi saw the virgin with “the Lamb of God” in her arms. An angel told King Benjamin, “His mother shall be called Mary.” Samuel promised that “there shall a new star arise.”",
+    "refs": [
+     {
+      "ref": "Isaiah 9:6",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/9?lang=eng&id=p6-p6#p6"
+     },
+     {
+      "ref": "Micah 5:2",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/micah/5?lang=eng&id=p2-p2#p2"
+     },
+     {
+      "ref": "1 Nephi 11:18–21",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11?lang=eng&id=p18-p21#p18"
+     },
+     {
+      "ref": "Mosiah 3:8",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=eng&id=p8-p8#p8"
+     },
+     {
+      "ref": "Helaman 14:5",
+      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/14?lang=eng&id=p5-p5#p5"
+     }
+    ]
+   },
    "story": {
     "title": "Good Tidings in Two Lands",
     "source": {
@@ -1163,16 +2152,22 @@
      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng&id=p18-p25#p18"
     }
    ],
-   "jtc": {
-    "chapter": 8,
-    "title": "The Babe of Bethlehem",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-8?lang=eng"
-   },
+   "jtc": [
+    {
+     "chapter": 5,
+     "title": "Earthly Advent of the Christ Predicted",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-5?lang=eng"
+    },
+    {
+     "chapter": 8,
+     "title": "The Babe of Bethlehem",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-8?lang=eng"
+    }
+   ],
    "forYou": "The shepherds “came with haste.” Tonight, step away from everything else for a quiet minute and come to Him too.",
    "ponder": "Jesus said He came “to fulfil all things” He had promised “from the foundation of the world” (3 Nephi 1:14). Which of His promises do you need most right now?",
-   "day": 24,
-   "era": "meridian",
    "status": "full",
+   "day": 24,
    "date": "Dec 24",
    "tense": "did",
    "image": {
@@ -1187,185 +2182,131 @@
    }
   },
   {
-   "day": 25,
-   "era": "meridian",
-   "status": "outline",
-   "title": "About My Father’s Business",
-   "summary": "Simeon held the baby. The boy Jesus taught in the temple. At His baptism the Father said, “This is my beloved Son.”",
-   "story": {
-    "title": "The boy Jesus in the temple",
-    "source": {
-     "ref": "Luke 2:40–52",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p40-p52#p40"
-    }
-   },
-   "quoteRefs": [
-    "Luke 2:49",
-    "Luke 2:52",
-    "Matthew 3:17"
-   ],
-   "read": [
-    {
-     "ref": "Luke 2:25–52",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=eng&id=p25-p52#p25"
-    },
-    {
-     "ref": "Matthew 3:13–17",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=eng&id=p13-p17#p13"
-    }
-   ],
-   "jtc": {
-    "chapter": 9,
-    "title": "The Boy of Nazareth",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-9?lang=eng"
-   },
-   "date": "Dec 25",
-   "tense": "did",
-   "image": {
-    "src": "img/day25.jpg",
-    "thumb": "img/day25-sm.jpg",
-    "w": 1200,
-    "h": 884,
-    "title": "Boy Jesus in the Temple",
-    "artist": "Heinrich Hofmann",
-    "page": "https://www.churchofjesuschrist.org/media/image/christ-doctors-temple-art-lds-ab8563d?lang=eng",
-    "ipCode": "CODE_0"
-   }
-  },
-  {
-   "day": 26,
-   "era": "meridian",
-   "status": "outline",
-   "title": "He Went About Doing Good",
-   "summary": "He healed, taught and lifted people one at a time.",
-   "story": {
-    "title": "The man at the pool of Bethesda",
-    "source": {
-     "ref": "John 5:1–9",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/5?lang=eng&id=p1-p9#p1"
-    }
-   },
-   "quoteRefs": [
-    "Acts 10:38",
-    "Matthew 11:28–30",
-    "Luke 4:18"
-   ],
-   "read": [
-    {
-     "ref": "John 5:1–9",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/5?lang=eng&id=p1-p9#p1"
-    },
-    {
-     "ref": "Luke 4:16–21",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=eng&id=p16-p21#p16"
-    }
-   ],
-   "jtc": {
-    "chapter": 12,
-    "title": "Early Incidents in Our Lord’s Public Ministry",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-12?lang=eng"
-   },
-   "date": "Dec 26",
-   "tense": "did",
-   "image": {
-    "src": "img/day26.jpg",
-    "thumb": "img/day26-sm.jpg",
-    "w": 1200,
-    "h": 750,
-    "title": "Christ and Man at Bethesda",
-    "artist": "",
-    "page": "https://www.churchofjesuschrist.org/media/image/miracles-of-jesus-pool-of-bethesda-1e9df37?lang=eng",
-    "ipCode": "CODE_0"
-   }
-  },
-  {
-   "day": 27,
-   "era": "meridian",
-   "status": "outline",
-   "title": "Gethsemane and Calvary",
-   "summary": "He suffered for our sins, pains and sicknesses, and He gave His life.",
-   "story": {
-    "title": "“Not my will, but thine, be done”",
-    "source": {
-     "ref": "Luke 22:39–46",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=eng&id=p39-p46#p39"
-    }
-   },
-   "quoteRefs": [
-    "D&C 19:16–19",
-    "Alma 7:11–12",
-    "Luke 23:34"
-   ],
-   "read": [
-    {
-     "ref": "Luke 22:39–46",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=eng&id=p39-p46#p39"
-    },
-    {
-     "ref": "D&C 19:16–19",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=eng&id=p16-p19#p16"
-    },
-    {
-     "ref": "Alma 7:11–13",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/7?lang=eng&id=p11-p13#p11"
-    }
-   ],
-   "jtc": {
-    "chapter": 33,
-    "title": "The Last Supper and the Betrayal",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-33?lang=eng"
-   },
-   "date": "Dec 27",
-   "tense": "did",
-   "image": {
-    "src": "img/day27.jpg",
-    "thumb": "img/day27-sm.jpg",
-    "w": 1200,
-    "h": 1319,
-    "title": "Jesus Praying in Gethsemane",
-    "artist": "",
-    "page": "https://www.churchofjesuschrist.org/media/image/jesus-praying-in-gethsemane-e32f582?lang=eng",
-    "ipCode": "CODE_0"
-   }
-  },
-  {
-   "day": 28,
    "era": "meridian",
    "status": "outline",
    "title": "He Is Risen",
-   "summary": "He rose the third day, ministered among the dead and the living, and came to the Nephites, letting them come “one by one.”",
-   "story": {
-    "title": "The Savior in the land Bountiful",
-    "source": {
-     "ref": "3 Nephi 11:8–17",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/11?lang=eng&id=p8-p17#p8"
-    }
-   },
-   "quoteRefs": [
-    "Luke 24:6",
-    "3 Nephi 11:10–11",
-    "3 Nephi 11:15"
-   ],
+   "summary": "He preached to the spirits in prison, then rose the third day and appeared to Mary Magdalene and His Apostles.",
+   "scene": "The empty tomb",
    "read": [
     {
      "ref": "Luke 24:1–12",
      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=eng&id=p1-p12#p1"
     },
     {
-     "ref": "3 Nephi 11:1–17",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/11?lang=eng&id=p1-p17#p1"
+     "ref": "John 20:11–18",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=eng&id=p11-p18#p11"
+    },
+    {
+     "ref": "D&C 138:18–19",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/138?lang=eng&id=p18-p19#p18"
     }
    ],
-   "jtc": {
-    "chapter": 37,
-    "title": "The Resurrection and the Ascension",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-37?lang=eng"
-   },
-   "date": "Dec 28",
+   "jtc": [
+    {
+     "chapter": 36,
+     "title": "In the Realm of Disembodied Spirits",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-36?lang=eng"
+    },
+    {
+     "chapter": 37,
+     "title": "The Resurrection and the Ascension",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-37?lang=eng"
+    }
+   ],
+   "note": "Christmas Day: “the story of Christmas is not fully told without the story of Easter” (Elder Craig C. Christensen).",
+   "day": 25,
+   "date": "Dec 25",
    "tense": "did",
    "image": {
-    "src": "img/day28.jpg",
-    "thumb": "img/day28-sm.jpg",
+    "src": "img/day25.jpg",
+    "thumb": "img/day25-sm.jpg",
+    "w": 1200,
+    "h": 1586,
+    "title": "Mary and the Resurrected Lord",
+    "artist": "Harry Anderson",
+    "page": "https://www.churchofjesuschrist.org/media/image/mary-and-the-resurrected-christ-1728928?lang=eng",
+    "ipCode": "CODE_0MR"
+   },
+   "noteSource": {
+    "ref": "Christensen, “The Fulness of the Story of Christmas” (2016)",
+    "url": "https://www.churchofjesuschrist.org/study/broadcasts/first-presidency-christmas-devotional/2016/12/the-fulness-of-the-story-of-christmas?lang=eng"
+   }
+  },
+  {
+   "era": "meridian",
+   "status": "outline",
+   "title": "Ye Shall Be Witnesses",
+   "summary": "He ascended to heaven, sent the Holy Ghost at Pentecost, appeared to Stephen and to Saul, and directed His Apostles.",
+   "scene": "The Ascension and the promise that He will return",
+   "read": [
+    {
+     "ref": "Acts 1:8–11",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/1?lang=eng&id=p8-p11#p8"
+    },
+    {
+     "ref": "Acts 2:1–4",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng&id=p1-p4#p1"
+    },
+    {
+     "ref": "Acts 9:3–6",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng&id=p3-p6#p3"
+    }
+   ],
+   "jtc": [
+    {
+     "chapter": 37,
+     "title": "The Resurrection and the Ascension",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-37?lang=eng"
+    },
+    {
+     "chapter": 38,
+     "title": "The Apostolic Ministry",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-38?lang=eng"
+    }
+   ],
+   "day": 26,
+   "date": "Dec 26",
+   "tense": "did",
+   "image": {
+    "src": "img/day26.jpg",
+    "thumb": "img/day26-sm.jpg",
+    "w": 1200,
+    "h": 862,
+    "title": "The Ascension of Jesus",
+    "artist": "Harry Anderson",
+    "page": "https://www.churchofjesuschrist.org/media/image/the-ascension-of-jesus-b54b00f?lang=eng",
+    "ipCode": "CODE_0"
+   }
+  },
+  {
+   "era": "meridian",
+   "status": "outline",
+   "title": "Other Sheep",
+   "summary": "He came to the Nephites, invited them to feel the prints in His hands “one by one,” blessed their children and wept.",
+   "scene": "Christ in the land Bountiful",
+   "read": [
+    {
+     "ref": "3 Nephi 11:8–17",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/11?lang=eng&id=p8-p17#p8"
+    },
+    {
+     "ref": "3 Nephi 17:21–24",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/17?lang=eng&id=p21-p24#p21"
+    }
+   ],
+   "jtc": [
+    {
+     "chapter": 39,
+     "title": "Ministry of the Resurrected Christ on the Western Hemisphere",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-39?lang=eng"
+    }
+   ],
+   "day": 27,
+   "date": "Dec 27",
+   "tense": "did",
+   "image": {
+    "src": "img/day27.jpg",
+    "thumb": "img/day27-sm.jpg",
     "w": 1200,
     "h": 484,
     "title": "Jesus Teaching in the Western Hemisphere",
@@ -1375,43 +2316,39 @@
    }
   },
   {
-   "day": 29,
    "era": "fulness",
    "status": "outline",
-   "title": "That He Lives!",
-   "summary": "He and the Father appeared to Joseph Smith. Today He leads His restored Church through living prophets and is hastening His work.",
-   "story": {
-    "title": "The First Vision",
-    "source": {
-     "ref": "Joseph Smith—History 1:14–17",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p14-p17#p14"
-    }
-   },
-   "quoteRefs": [
-    "Joseph Smith—History 1:17",
-    "D&C 76:22–23",
-    "D&C 110:4"
-   ],
+   "title": "Light After the Long Night",
+   "summary": "After centuries of apostasy, the Father and the Son appeared to Joseph Smith in 1820 and opened the last dispensation.",
+   "scene": "The First Vision",
    "read": [
+    {
+     "ref": "Amos 8:11–12",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/8?lang=eng&id=p11-p12#p11"
+    },
     {
      "ref": "Joseph Smith—History 1:14–20",
      "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p14-p20#p14"
-    },
-    {
-     "ref": "D&C 110:1–4",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/110?lang=eng&id=p1-p4#p1"
     }
    ],
-   "jtc": {
-    "chapter": 41,
-    "title": "Personal Manifestations of God the Eternal Father and of His Son Jesus Christ in Modern Times",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-41?lang=eng"
-   },
-   "date": "Dec 29",
-   "tense": "does",
+   "jtc": [
+    {
+     "chapter": 40,
+     "title": "The Long Night of Apostasy",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-40?lang=eng"
+    },
+    {
+     "chapter": 41,
+     "title": "Personal Manifestations of God the Eternal Father and of His Son Jesus Christ in Modern Times",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-41?lang=eng"
+    }
+   ],
+   "day": 28,
+   "date": "Dec 28",
+   "tense": "did",
    "image": {
-    "src": "img/day29.jpg",
-    "thumb": "img/day29-sm.jpg",
+    "src": "img/day28.jpg",
+    "thumb": "img/day28-sm.jpg",
     "w": 950,
     "h": 1280,
     "title": "The First Vision",
@@ -1421,38 +2358,86 @@
    }
   },
   {
-   "day": 30,
+   "era": "fulness",
+   "status": "outline",
+   "title": "His Work Today",
+   "summary": "He restored His priesthood and Church, appeared in the Kirtland Temple, and today leads His Church through living prophets as temples spread across the earth.",
+   "scene": "Jesus Christ appears in the Kirtland Temple",
+   "read": [
+    {
+     "ref": "D&C 110:1–10",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/110?lang=eng&id=p1-p10#p1"
+    },
+    {
+     "ref": "D&C 1:30",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=eng&id=p30-p30#p30"
+    }
+   ],
+   "jtc": [
+    {
+     "chapter": 1,
+     "title": "Introduction",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-1?lang=eng"
+    },
+    {
+     "chapter": 41,
+     "title": "Personal Manifestations of God the Eternal Father and of His Son Jesus Christ in Modern Times",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-41?lang=eng"
+    }
+   ],
+   "note": "President Russell M. Nelson, Oct. 2024: “The Lord is indeed hastening His work.”",
+   "day": 29,
+   "date": "Dec 29",
+   "tense": "does",
+   "image": {
+    "src": "img/day29.jpg",
+    "thumb": "img/day29-sm.jpg",
+    "w": 881,
+    "h": 1287,
+    "title": "Kirtland Temple",
+    "artist": "",
+    "page": "https://www.churchofjesuschrist.org/media/image/kirtland-ohio-temple-dc20af2?lang=eng",
+    "ipCode": "CODE_0"
+   },
+   "noteSource": {
+    "ref": "Nelson, “The Lord Jesus Christ Will Come Again” (Oct. 2024)",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/2024/10/57nelson?lang=eng"
+   }
+  },
+  {
    "era": "future",
    "status": "outline",
    "title": "This Same Jesus Shall Come",
-   "summary": "Angels promised He would come again “in like manner.” He will come in glory to reign.",
-   "story": {
-    "title": "The Ascension from the Mount of Olives",
-    "source": {
-     "ref": "Acts 1:9–11",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/1?lang=eng&id=p9-p11#p9"
-    }
-   },
-   "quoteRefs": [
-    "Acts 1:11",
-    "D&C 45:44",
-    "Nelson, Oct. 2024: “The Lord Jesus Christ Will Come Again”"
-   ],
+   "summary": "Angels promised He would return “in like manner.” He will come in power and great glory, and the wise will be ready like the five virgins.",
+   "scene": "The Ascension promise",
    "read": [
     {
      "ref": "Acts 1:9–11",
      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/1?lang=eng&id=p9-p11#p9"
     },
     {
-     "ref": "D&C 45:44–59",
-     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=eng&id=p44-p59#p44"
+     "ref": "Matthew 25:1–13",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/25?lang=eng&id=p1-p13#p1"
+    },
+    {
+     "ref": "D&C 45:44",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=eng&id=p44-p44#p44"
     }
    ],
-   "jtc": {
-    "chapter": 42,
-    "title": "Jesus the Christ to Return",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-42?lang=eng"
-   },
+   "jtc": [
+    {
+     "chapter": 32,
+     "title": "Further Instruction to the Apostles",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-32?lang=eng"
+    },
+    {
+     "chapter": 42,
+     "title": "Jesus the Christ to Return",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-42?lang=eng"
+    }
+   ],
+   "note": "President Russell M. Nelson, Oct. 2024: “Now is the time for you and for me to prepare for the Second Coming.”",
+   "day": 30,
    "date": "Dec 30",
    "tense": "will",
    "image": {
@@ -1464,9 +2449,14 @@
     "artist": "Harry Anderson",
     "page": "https://www.churchofjesuschrist.org/media/image/the-second-coming-a824e2d?lang=eng",
     "ipCode": "CODE_0"
+   },
+   "noteSource": {
+    "ref": "Nelson, “The Lord Jesus Christ Will Come Again” (Oct. 2024)",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/2024/10/57nelson?lang=eng"
    }
   },
   {
+   "era": "millennium",
    "title": "It Is Done",
    "summary": "After He comes again, Jesus Christ will reign personally on the earth for a thousand years of peace, and Satan will be bound. Then all will be resurrected and stand before Him at the Final Judgment. When He has “perfected his work,” He will present the kingdom to His Father, spotless. The One who began this work before the world was will finish it.",
    "story": {
@@ -1532,20 +2522,21 @@
      "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/philip/1?lang=eng&id=p6-p6#p6"
     }
    ],
-   "jtc": {
-    "chapter": 42,
-    "title": "Jesus the Christ to Return",
-    "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-42?lang=eng"
-   },
+   "jtc": [
+    {
+     "chapter": 42,
+     "title": "Jesus the Christ to Return",
+     "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-42?lang=eng"
+    }
+   ],
    "forYou": "Whatever feels unfair or unfinished in your life right now, He has promised to make all things new. As the For the Strength of Youth magazine puts it, “Many things we were deprived of in this life will be set right.”",
    "forYouSource": {
     "ref": "“What do we know about the Millennium?” For the Strength of Youth, Oct. 2026",
     "url": "https://www.churchofjesuschrist.org/study/ftsoy/2026/10/what-do-we-know-about-the-millennium?lang=eng"
    },
    "ponder": "He was there at the beginning, and He will be there at the end. Paul promised that “he which hath begun a good work in you will perform it” (Philippians 1:6). What good work do you hope He finishes in you?",
-   "day": 31,
-   "era": "millennium",
    "status": "full",
+   "day": 31,
    "date": "Dec 31",
    "tense": "will",
    "image": {

@@ -22,3 +22,9 @@ All accessed 2026-11-26 unless noted. Approved sources only.
 | Oaks, "Kingdoms of Glory" (Oct. 2023) | https://www.churchofjesuschrist.org/study/general-conference/2023/10/17oaks?lang=eng | Day 31 |
 | Saints vol. 1 ch. 14 "Visions and Nightmares" | https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=eng | Day 31 story |
 | Scriptures (each fetched): D&C 19, 45, 76, 93, 101; John 1, 17; Luke 2; Col 1; Heb 12; 1 Pet 1; 1 Cor 15; Rev 20, 21; Moses 1, 4; Abr 3; A of F; Ether 3; 3 Ne 1 | https://www.churchofjesuschrist.org/study/scriptures?lang=eng | Days 1, 24, 31 |
+| North Pole Post source (style reference) | github.com/mjj2u2/apps → north-pole-post/ | Design language |
+| Guide to the Scriptures, "Jesus Christ" (Types or symbols of Christ) | https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=eng | Shadow pairings |
+| Bible Dictionary, "Dispensations" | https://www.churchofjesuschrist.org/study/scriptures/bd/dispensations?lang=eng | Eras, Jaredite and Nephite dispensations |
+| Come, Follow Me OT 2026 (lessons 01–52) | https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026?lang=eng | Shadow pairings (e.g., lesson 12 Joseph ↔ Luke 4:18) |
+| Jesus the Christ ch. 1–42 (all section headings) | research/jtc-sections.txt | Roadmap |
+| Nelson, "The Lord Jesus Christ Will Come Again" (Oct. 2024) | https://www.churchofjesuschrist.org/study/general-conference/2024/10/57nelson?lang=eng | Days 29–30 |

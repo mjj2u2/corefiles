@@ -15,8 +15,10 @@
 - `tools/media_catalog.py <collection-slug>…`: lists Gospel Media Library images through the site's `/media/api/getcollection` endpoint.
 - `research/media-catalog-full.tsv`: about 1,078 Church images (Jesus Christ, Christmas, Gospel Art, Easter collections).
 
-## Current state (end of session 1, 2026-11-26)
-- **Mockup published:** https://claude.ai/artifact/RyrwJYcd4rDED1khP4fSKJ. Days 1, 24 and 31 are written in full and verified; 28 days are outlines. It is waiting on the user's review (QUESTIONS.md).
-- To rebuild locally: `python3 tools/fetch_images.py` (downloads the images), then serve `app/` (for example `python3 -m http.server` in app/) and open index.html.
-- To republish from a new session: read the artifact first (`Artifact action=read url=…`), then publish `living-christ/app/index.html` with `url` set to the artifact and `root=living-christ/app`, and `files` = days.json plus all img/*.jpg.
-- `research/make_days_scaffold.py` generated the first days.json. From now on, **edit app/days.json directly**; it is the source of truth.
+## Current state (end of session 2, 2026-11-26)
+- **Mockup v2 published:** https://claude.ai/artifact/RyrwJYcd4rDED1khP4fSKJ, using the shadow + fulfillment structure and North Pole Post styling. It is waiting on the user's review.
+- Content: `app/days.json` is the source of truth. `research/make_days_v2.py` generated it; don't rerun the generator unless you intend to overwrite hand edits.
+- Images: `python3 tools/fetch_images.py` downloads all 54 (shadow = dayNN.jpg, fulfillment = dayNN-f.jpg) into app/img (gitignored).
+- Verify before every publish: `python3 tools/verify_quotes.py --log` and `python3 tools/verify_refs.py --log`. Both must pass.
+- Style reference: `mjj2u2/apps` → `north-pole-post/` (read-only). Keep it reverent, with no script fonts.
+- To republish: read the artifact, then publish `living-christ/app/index.html` with url=…, root=living-christ/app, files = days.json plus every img/*.jpg (109 files).
